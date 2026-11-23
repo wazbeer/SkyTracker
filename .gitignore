@@ -1,0 +1,9 @@
+.venv/
+.env
+.idea
+.logs/
+.pytest_cache/
+.htmlcov/
+__pycache__/
+.idea/
+reports/
