@@ -1,5 +1,6 @@
 from abc import abstractmethod, ABC
 import requests
+import json
 
 
 class BaseAPI(ABC):
@@ -50,10 +51,14 @@ class AeroplanesAPI(BaseAPI):
 
 if __name__ == "__main__":
     api = AeroplanesAPI()
-    coords = api.get_country_coordinates("Ukraine")
+    coords = api.get_country_coordinates("Spain")
     print("Координаты Испании:", coords)
-    planes = api.get_aeroplanes("Ukraine")
+    planes = api.get_aeroplanes("Spain")
     print(f"Найдено самолетов: {len(planes)}")
     print("Самолёты над Испанией:", planes)
     if planes:
         print("Пример данных первого самолета:", planes[0])
+    for plane in planes:
+        if plane[-1] != 0:
+            print(plane)
+    print(("endw"))
