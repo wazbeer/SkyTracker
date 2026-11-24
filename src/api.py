@@ -1,6 +1,5 @@
 from abc import abstractmethod, ABC
 import requests
-import json
 
 
 class BaseAPI(ABC):

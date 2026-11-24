@@ -1,5 +1,7 @@
 class Aeroplane():
-    def __init__(self, bit_address:str, callsign:str, origin_country: str, on_ground: bool, geo_altitude: float, velocity: float):
+    def __init__(
+            self, bit_address:str, callsign:str, origin_country: str, on_ground: bool, geo_altitude: float, velocity: float
+    ):
         if isinstance(bit_address, str):
             self.__bit_address = bit_address.strip()
         else:
@@ -81,3 +83,13 @@ class Aeroplane():
             new_aeroplane = Aeroplane(item[0], item[1], item[2], item[8], item[13],item[9])
             object_list.append(new_aeroplane)
         return object_list
+
+    def to_dict(self) -> dict:
+        return {
+            "bit_address": self.bit_address,
+            "callsign": self.callsign,
+            "origin_country": self.origin_country,
+            "on_ground": self.on_ground,
+            "geo_altitude": self.geo_altitude,
+            "velocity": self.velocity,
+        }
