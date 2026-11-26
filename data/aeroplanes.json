@@ -1,0 +1,6386 @@
+[
+    {
+        "bit_address": "39de50",
+        "callsign": "TVF24YL",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10591.8,
+        "velocity": 184.78
+    },
+    {
+        "bit_address": "39de55",
+        "callsign": "TVF207Z",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "39de46",
+        "callsign": "TVF811P",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11338.56,
+        "velocity": 243.34
+    },
+    {
+        "bit_address": "39de40",
+        "callsign": "TVF91JG",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10850.88,
+        "velocity": 253.9
+    },
+    {
+        "bit_address": "511194",
+        "callsign": "MBU2VF",
+        "origin_country": "Estonia",
+        "on_ground": false,
+        "geo_altitude": 11254.74,
+        "velocity": 189.96
+    },
+    {
+        "bit_address": "46b832",
+        "callsign": "AEE2LP",
+        "origin_country": "Greece",
+        "on_ground": false,
+        "geo_altitude": 10378.44,
+        "velocity": 256.75
+    },
+    {
+        "bit_address": "4aca93",
+        "callsign": "NSZ2WK",
+        "origin_country": "Sweden",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.29
+    },
+    {
+        "bit_address": "4aca8a",
+        "callsign": "NSZ2884",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 3581.4,
+        "velocity": 147.33
+    },
+    {
+        "bit_address": "4aca8f",
+        "callsign": "NSZ21U",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 281.94,
+        "velocity": 69.25
+    },
+    {
+        "bit_address": "344487",
+        "callsign": "AEA69LH",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 7490.46,
+        "velocity": 178.32
+    },
+    {
+        "bit_address": "344481",
+        "callsign": "IBE06WW",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10744.2,
+        "velocity": 263.11
+    },
+    {
+        "bit_address": "343141",
+        "callsign": "IBS15KQ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10584.18,
+        "velocity": 185.92
+    },
+    {
+        "bit_address": "471f68",
+        "callsign": "WMT899",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 10660.38,
+        "velocity": 228.94
+    },
+    {
+        "bit_address": "34440a",
+        "callsign": "VLG3NU",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8008.62,
+        "velocity": 230.48
+    },
+    {
+        "bit_address": "34440b",
+        "callsign": "VLG38SA",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11742.42,
+        "velocity": 204.24
+    },
+    {
+        "bit_address": "471f38",
+        "callsign": "WZZ1858",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 10774.68,
+        "velocity": 271.63
+    },
+    {
+        "bit_address": "471f04",
+        "callsign": "WMT6H",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 11620.5,
+        "velocity": 241.24
+    },
+    {
+        "bit_address": "a34358",
+        "callsign": "UAL770",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 60.96,
+        "velocity": 87.92
+    },
+    {
+        "bit_address": "407b8e",
+        "callsign": "BAW481B",
+        "origin_country": "United Kingdom",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3c4b4e",
+        "callsign": "EWG5ZW",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 191.74
+    },
+    {
+        "bit_address": "3c4b4c",
+        "callsign": "EWG58F",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 2141.22,
+        "velocity": 142.42
+    },
+    {
+        "bit_address": "4aca13",
+        "callsign": "NSZ8JT",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 7680.96,
+        "velocity": 245.6
+    },
+    {
+        "bit_address": "471fa1",
+        "callsign": "WZZ46UU",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 11201.4,
+        "velocity": 194.34
+    },
+    {
+        "bit_address": "34324f",
+        "callsign": "IBE04AM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 701.04,
+        "velocity": 71.61
+    },
+    {
+        "bit_address": "38019a",
+        "callsign": "AIBIA2D",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "34454b",
+        "callsign": "VLG12FC",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 6.43
+    },
+    {
+        "bit_address": "344501",
+        "callsign": "VLG87CY",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2293.62,
+        "velocity": 116.27
+    },
+    {
+        "bit_address": "e072cf",
+        "callsign": "ARG1132",
+        "origin_country": "Argentina",
+        "on_ground": false,
+        "geo_altitude": 9311.64,
+        "velocity": 194.19
+    },
+    {
+        "bit_address": "3453d3",
+        "callsign": "ANE10EV",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10142.22,
+        "velocity": 223.39
+    },
+    {
+        "bit_address": "440075",
+        "callsign": "EJU52JL",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11628.12,
+        "velocity": 259.06
+    },
+    {
+        "bit_address": "440072",
+        "callsign": "EJU32BT",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 7528.56,
+        "velocity": 220.87
+    },
+    {
+        "bit_address": "440014",
+        "callsign": "ONI68N",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 365.76,
+        "velocity": 52.36
+    },
+    {
+        "bit_address": "344195",
+        "callsign": "ANE62AP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1043.94,
+        "velocity": 75.94
+    },
+    {
+        "bit_address": "344297",
+        "callsign": "AEA37AF",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9624.06,
+        "velocity": 242.16
+    },
+    {
+        "bit_address": "4784c2",
+        "callsign": "NSZ5025",
+        "origin_country": "Norway",
+        "on_ground": false,
+        "geo_altitude": 10828.02,
+        "velocity": 270.52
+    },
+    {
+        "bit_address": "344213",
+        "callsign": "ANE19TF",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2194.56,
+        "velocity": 130.39
+    },
+    {
+        "bit_address": "896192",
+        "callsign": "UAE51P",
+        "origin_country": "United Arab Emirates",
+        "on_ground": false,
+        "geo_altitude": 9829.8,
+        "velocity": 209.12
+    },
+    {
+        "bit_address": "38119a",
+        "callsign": "AIB03DN",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.29
+    },
+    {
+        "bit_address": "440179",
+        "callsign": "EJU37AZ",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 253.28
+    },
+    {
+        "bit_address": "440172",
+        "callsign": "EJU7934",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 3284.22,
+        "velocity": 170.98
+    },
+    {
+        "bit_address": "440195",
+        "callsign": "EJU53NR",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 10507.98,
+        "velocity": 233.29
+    },
+    {
+        "bit_address": "45211b",
+        "callsign": "BBG251",
+        "origin_country": "Bulgaria",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 6.94
+    },
+    {
+        "bit_address": "4bd8c7",
+        "callsign": "TKJ1AU",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 281.94,
+        "velocity": 73.7
+    },
+    {
+        "bit_address": "300a3c",
+        "callsign": "SIO801",
+        "origin_country": "Italy",
+        "on_ground": false,
+        "geo_altitude": 12595.86,
+        "velocity": 247.21
+    },
+    {
+        "bit_address": "440115",
+        "callsign": "EJU38KZ",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11963.4,
+        "velocity": 220.03
+    },
+    {
+        "bit_address": "4892c1",
+        "callsign": "ENT3XZ",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11506.2,
+        "velocity": 265.54
+    },
+    {
+        "bit_address": "4892c0",
+        "callsign": "ENT9YK",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11117.58,
+        "velocity": 175.04
+    },
+    {
+        "bit_address": "4892c7",
+        "callsign": "ENT8DW",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 9410.7,
+        "velocity": 204.14
+    },
+    {
+        "bit_address": "38127a",
+        "callsign": "AIB02DU",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "39dd05",
+        "callsign": "TVF42TR",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11803.38,
+        "velocity": 210.14
+    },
+    {
+        "bit_address": "3451da",
+        "callsign": "ANE1040",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.46
+    },
+    {
+        "bit_address": "4bb248",
+        "callsign": "THY62Q",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 9707.88,
+        "velocity": 258.59
+    },
+    {
+        "bit_address": "3451ca",
+        "callsign": "RSC6LB",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2606.04,
+        "velocity": 138.63
+    },
+    {
+        "bit_address": "3451d8",
+        "callsign": "ANE57LC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 647.7,
+        "velocity": 65.97
+    },
+    {
+        "bit_address": "3451d4",
+        "callsign": "VLG1549",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1790.7,
+        "velocity": 134.83
+    },
+    {
+        "bit_address": "4bb261",
+        "callsign": "THY4WQ",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 10386.06,
+        "velocity": 226.05
+    },
+    {
+        "bit_address": "020105",
+        "callsign": "RAM930G",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10302.24,
+        "velocity": 203.69
+    },
+    {
+        "bit_address": "44cdcd",
+        "callsign": "BEL9PW",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 10393.68,
+        "velocity": 248.37
+    },
+    {
+        "bit_address": "4bb273",
+        "callsign": "THY4ZP",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 10287,
+        "velocity": 247.96
+    },
+    {
+        "bit_address": "020176",
+        "callsign": "MAC117",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11003.28,
+        "velocity": 217.85
+    },
+    {
+        "bit_address": "020124",
+        "callsign": "MAC383",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10515.6,
+        "velocity": 221.57
+    },
+    {
+        "bit_address": "020122",
+        "callsign": "RAM216",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11094.72,
+        "velocity": 260.84
+    },
+    {
+        "bit_address": "34659a",
+        "callsign": "IBE0137",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11673.84,
+        "velocity": 262.09
+    },
+    {
+        "bit_address": "02013a",
+        "callsign": "RAM800F",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11856.72,
+        "velocity": 199.35
+    },
+    {
+        "bit_address": "34668c",
+        "callsign": "SVA2063",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 4511.04,
+        "velocity": 189.32
+    },
+    {
+        "bit_address": "346691",
+        "callsign": "VLG83HP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 7056.12,
+        "velocity": 225.26
+    },
+    {
+        "bit_address": "4d03c6",
+        "callsign": "NATO04",
+        "origin_country": "Luxembourg",
+        "on_ground": false,
+        "geo_altitude": 9250.68,
+        "velocity": 171
+    },
+    {
+        "bit_address": "02019b",
+        "callsign": "RAM950X",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11529.06,
+        "velocity": 244.31
+    },
+    {
+        "bit_address": "39a53b",
+        "callsign": "FWXLD",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "345318",
+        "callsign": "IBE0131",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11079.48,
+        "velocity": 247.25
+    },
+    {
+        "bit_address": "345313",
+        "callsign": "VLG4TT",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 12001.5,
+        "velocity": 230.33
+    },
+    {
+        "bit_address": "346612",
+        "callsign": "VOE7CM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 6728.46,
+        "velocity": 216.37
+    },
+    {
+        "bit_address": "4ab827",
+        "callsign": "NSZ6BG",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 10728.96,
+        "velocity": 293.83
+    },
+    {
+        "bit_address": "0200af",
+        "callsign": "RAM637K",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11513.82,
+        "velocity": 261.17
+    },
+    {
+        "bit_address": "4bb20f",
+        "callsign": "THY4QR",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 10622.28,
+        "velocity": 229.14
+    },
+    {
+        "bit_address": "3452c7",
+        "callsign": "ANE1326",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2560.32,
+        "velocity": 139.51
+    },
+    {
+        "bit_address": "02006f",
+        "callsign": "RAM788H",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11102.34,
+        "velocity": 175.5
+    },
+    {
+        "bit_address": "02006e",
+        "callsign": "RAM572",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10500.36,
+        "velocity": 229.86
+    },
+    {
+        "bit_address": "020073",
+        "callsign": "RAM639M",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10812.78,
+        "velocity": 274.75
+    },
+    {
+        "bit_address": "02005a",
+        "callsign": "RAM690T",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 3695.7,
+        "velocity": 185.72
+    },
+    {
+        "bit_address": "344158",
+        "callsign": "VLG3JC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1280.16,
+        "velocity": 87.17
+    },
+    {
+        "bit_address": "484f6d",
+        "callsign": "TRA10G",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 11231.88,
+        "velocity": 205.29
+    },
+    {
+        "bit_address": "4d02df",
+        "callsign": "JFA67X",
+        "origin_country": "Luxembourg",
+        "on_ground": false,
+        "geo_altitude": 7520.94,
+        "velocity": 203.88
+    },
+    {
+        "bit_address": "34540f",
+        "callsign": "F02",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 22.64
+    },
+    {
+        "bit_address": "460f46",
+        "callsign": "FSF601B",
+        "origin_country": "Finland",
+        "on_ground": false,
+        "geo_altitude": 5798.82,
+        "velocity": 142.35
+    },
+    {
+        "bit_address": "491470",
+        "callsign": "ADM593",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1531.62,
+        "velocity": 36.84
+    },
+    {
+        "bit_address": "e80492",
+        "callsign": "TAM8157",
+        "origin_country": "Chile",
+        "on_ground": false,
+        "geo_altitude": 11605.26,
+        "velocity": 276.57
+    },
+    {
+        "bit_address": "3c49d4",
+        "callsign": "EWG55UA",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10949.94,
+        "velocity": 257.07
+    },
+    {
+        "bit_address": "3965aa",
+        "callsign": "AFR702",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 9509.76,
+        "velocity": 302.08
+    },
+    {
+        "bit_address": "e8044e",
+        "callsign": "LPE2484",
+        "origin_country": "Chile",
+        "on_ground": false,
+        "geo_altitude": 12230.1,
+        "velocity": 226.91
+    },
+    {
+        "bit_address": "345084",
+        "callsign": "VLG5AE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8534.4,
+        "velocity": 205.45
+    },
+    {
+        "bit_address": "e80475",
+        "callsign": "TAM8149",
+        "origin_country": "Chile",
+        "on_ground": false,
+        "geo_altitude": 8244.84,
+        "velocity": 270.01
+    },
+    {
+        "bit_address": "e80472",
+        "callsign": "TAM8075",
+        "origin_country": "Chile",
+        "on_ground": false,
+        "geo_altitude": 11056.62,
+        "velocity": 256.76
+    },
+    {
+        "bit_address": "e8046d",
+        "callsign": "TAM8150",
+        "origin_country": "Chile",
+        "on_ground": false,
+        "geo_altitude": 12550.14,
+        "velocity": 225.18
+    },
+    {
+        "bit_address": "346398",
+        "callsign": "IBB88UP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11643.36,
+        "velocity": 218.95
+    },
+    {
+        "bit_address": "346385",
+        "callsign": "AZU8755",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11384.28,
+        "velocity": 266.26
+    },
+    {
+        "bit_address": "345041",
+        "callsign": "VLG8020",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3672.84,
+        "velocity": 167.01
+    },
+    {
+        "bit_address": "345043",
+        "callsign": "VLG82RA",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.03
+    },
+    {
+        "bit_address": "34768d",
+        "callsign": "VLG1JN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9974.58,
+        "velocity": 184.5
+    },
+    {
+        "bit_address": "34768f",
+        "callsign": "VLG86UJ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11650.98,
+        "velocity": 227.79
+    },
+    {
+        "bit_address": "34644e",
+        "callsign": "IBS1664",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2750.82,
+        "velocity": 135.03
+    },
+    {
+        "bit_address": "34644b",
+        "callsign": "IBS15XP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11033.76,
+        "velocity": 233.45
+    },
+    {
+        "bit_address": "346458",
+        "callsign": "IBE05KA",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 6957.06,
+        "velocity": 237.04
+    },
+    {
+        "bit_address": "346442",
+        "callsign": "RSC68ZH",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1897.38,
+        "velocity": 79.37
+    },
+    {
+        "bit_address": "389ffb",
+        "callsign": "FWZNQ",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "407862",
+        "callsign": "EXS1YM",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11742.42,
+        "velocity": 184.02
+    },
+    {
+        "bit_address": "461f5a",
+        "callsign": "FIN55L",
+        "origin_country": "Finland",
+        "on_ground": false,
+        "geo_altitude": 12100.56,
+        "velocity": 244.48
+    },
+    {
+        "bit_address": "346419",
+        "callsign": "IBE6113",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11689.08,
+        "velocity": 261.76
+    },
+    {
+        "bit_address": "38335a",
+        "callsign": "AIBXL06",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4076dd",
+        "callsign": "EXS8UA",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11559.54,
+        "velocity": 201.68
+    },
+    {
+        "bit_address": "4076e4",
+        "callsign": "BAW669",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 183.87
+    },
+    {
+        "bit_address": "3463cb",
+        "callsign": "HRN125",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 6713.22,
+        "velocity": 203.75
+    },
+    {
+        "bit_address": "484cc3",
+        "callsign": "KLC85G",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 11277.6,
+        "velocity": 259.97
+    },
+    {
+        "bit_address": "388f7b",
+        "callsign": "AIB836ER",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "497fa2",
+        "callsign": "BLACK41",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1394.46,
+        "velocity": 73.63
+    },
+    {
+        "bit_address": "44ccc2",
+        "callsign": "BEL21W",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 10949.94,
+        "velocity": 280.97
+    },
+    {
+        "bit_address": "44ccd1",
+        "callsign": "BEL2RG",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 10965.18,
+        "velocity": 271.19
+    },
+    {
+        "bit_address": "44ccd8",
+        "callsign": "BEL7MX",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 11559.54,
+        "velocity": 268.48
+    },
+    {
+        "bit_address": "780bb8",
+        "callsign": "CAO1005",
+        "origin_country": "China",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "461fa7",
+        "callsign": "FIN96W",
+        "origin_country": "Finland",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 259.49
+    },
+    {
+        "bit_address": "4911f4",
+        "callsign": "VVV451",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "471a7b",
+        "callsign": "FRF501",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 6248.4,
+        "velocity": 115.96
+    },
+    {
+        "bit_address": "0201a5",
+        "callsign": "AOM386M",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11978.64,
+        "velocity": 260.9
+    },
+    {
+        "bit_address": "0201a0",
+        "callsign": "RAM770T",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10576.56,
+        "velocity": 192.65
+    },
+    {
+        "bit_address": "345250",
+        "callsign": "ANE61HB",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3360.42,
+        "velocity": 184.01
+    },
+    {
+        "bit_address": "0201c2",
+        "callsign": "RAM832B",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11163.3,
+        "velocity": 180.1
+    },
+    {
+        "bit_address": "406660",
+        "callsign": "TOM8JN",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 7825.74,
+        "velocity": 194.21
+    },
+    {
+        "bit_address": "345215",
+        "callsign": "AEA6060",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.8
+    },
+    {
+        "bit_address": "4d00c3",
+        "callsign": "LGL599",
+        "origin_country": "Luxembourg",
+        "on_ground": false,
+        "geo_altitude": 6057.9,
+        "velocity": 180.64
+    },
+    {
+        "bit_address": "345207",
+        "callsign": "VLG74XG",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10965.18,
+        "velocity": 257.31
+    },
+    {
+        "bit_address": "39a407",
+        "callsign": "FNY55B3",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 13098.78,
+        "velocity": 199.37
+    },
+    {
+        "bit_address": "3c49b1",
+        "callsign": "TUI4LM",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11056.62,
+        "velocity": 252.97
+    },
+    {
+        "bit_address": "0201d6",
+        "callsign": "RAM818I",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11879.58,
+        "velocity": 205.65
+    },
+    {
+        "bit_address": "0201d5",
+        "callsign": "RAM802L",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11117.58,
+        "velocity": 180.31
+    },
+    {
+        "bit_address": "4ca4f4",
+        "callsign": "RYR48KC",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10805.16,
+        "velocity": 276.96
+    },
+    {
+        "bit_address": "4ca4f0",
+        "callsign": "RYR38YR",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11559.54,
+        "velocity": 205.78
+    },
+    {
+        "bit_address": "49d3d3",
+        "callsign": "TVS4146",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 10767.06,
+        "velocity": 272.95
+    },
+    {
+        "bit_address": "49d56e",
+        "callsign": "AAN141",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 13197.84,
+        "velocity": 196.56
+    },
+    {
+        "bit_address": "4ba9ef",
+        "callsign": "THY6429",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 11719.56,
+        "velocity": 223.62
+    },
+    {
+        "bit_address": "383dba",
+        "callsign": "FWWRV",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 8115.3,
+        "velocity": 64.49
+    },
+    {
+        "bit_address": "44d1a7",
+        "callsign": "JAF50T",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 11315.7,
+        "velocity": 208.69
+    },
+    {
+        "bit_address": "502d44",
+        "callsign": "BTI26R",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 7932.42,
+        "velocity": 225.98
+    },
+    {
+        "bit_address": "3d0643",
+        "callsign": "IFJ34W",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 350.52,
+        "velocity": 45.93
+    },
+    {
+        "bit_address": "485209",
+        "callsign": "TRA22C",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 10713.72,
+        "velocity": 291.96
+    },
+    {
+        "bit_address": "479ee7",
+        "callsign": "NSZ5324",
+        "origin_country": "Norway",
+        "on_ground": false,
+        "geo_altitude": 8153.4,
+        "velocity": 228.7
+    },
+    {
+        "bit_address": "502ce5",
+        "callsign": "BTI8EP",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 8161.02,
+        "velocity": 271.7
+    },
+    {
+        "bit_address": "49d42b",
+        "callsign": "TVS1BC",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 11620.5,
+        "velocity": 262.83
+    },
+    {
+        "bit_address": "502d7a",
+        "callsign": "BTI7FR",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 12169.14,
+        "velocity": 243.46
+    },
+    {
+        "bit_address": "3b7544",
+        "callsign": "MULE20",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 6187.44,
+        "velocity": 198.51
+    },
+    {
+        "bit_address": "39bda3",
+        "callsign": "AFR15EZ",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11788.14,
+        "velocity": 185.49
+    },
+    {
+        "bit_address": "39bda4",
+        "callsign": "AFR75XX",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 1280.16,
+        "velocity": 113.53
+    },
+    {
+        "bit_address": "a19df5",
+        "callsign": "N203JE",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 1028.7,
+        "velocity": 85.58
+    },
+    {
+        "bit_address": "0d08d1",
+        "callsign": "AMX021",
+        "origin_country": "Mexico",
+        "on_ground": false,
+        "geo_altitude": 5867.4,
+        "velocity": 211.86
+    },
+    {
+        "bit_address": "396e5b",
+        "callsign": "BOR400",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 152.1,
+        "velocity": 0
+    },
+    {
+        "bit_address": "34250a",
+        "callsign": "IBE04PP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8877.3,
+        "velocity": 250.73
+    },
+    {
+        "bit_address": "3410c1",
+        "callsign": "7777XTBN",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 77.17
+    },
+    {
+        "bit_address": "4ba90b",
+        "callsign": "THY1FX",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 11391.9,
+        "velocity": 213.48
+    },
+    {
+        "bit_address": "3424d4",
+        "callsign": "VLG5CN",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3424d1",
+        "callsign": "VLG61PC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9464.04,
+        "velocity": 251.41
+    },
+    {
+        "bit_address": "3939e4",
+        "callsign": "TJT32WP",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "406caa",
+        "callsign": "EXS57L",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12443.46,
+        "velocity": 195.55
+    },
+    {
+        "bit_address": "4ca214",
+        "callsign": "EIN708",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 12192,
+        "velocity": 251.04
+    },
+    {
+        "bit_address": "34258f",
+        "callsign": "VLG7QE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10919.46,
+        "velocity": 205.59
+    },
+    {
+        "bit_address": "44093e",
+        "callsign": "EJU1873",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 10302.24,
+        "velocity": 223.8
+    },
+    {
+        "bit_address": "4ca27a",
+        "callsign": "RYR28VC",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10988.04,
+        "velocity": 206.2
+    },
+    {
+        "bit_address": "49d287",
+        "callsign": "TVS49A",
+        "origin_country": "Czech Republic",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 4.37
+    },
+    {
+        "bit_address": "39ceb5",
+        "callsign": "TVF8472",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11948.16,
+        "velocity": 235.08
+    },
+    {
+        "bit_address": "39ceaa",
+        "callsign": "TVF79CR",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 9288.78,
+        "velocity": 230.55
+    },
+    {
+        "bit_address": "39ceac",
+        "callsign": "TVF99CM",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 1805.94,
+        "velocity": 137.9
+    },
+    {
+        "bit_address": "39cea5",
+        "callsign": "TVF13EQ",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 12092.94,
+        "velocity": 258.59
+    },
+    {
+        "bit_address": "3e3655",
+        "callsign": "DILTT",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 2026.92,
+        "velocity": 73.21
+    },
+    {
+        "bit_address": "440607",
+        "callsign": "AUA42CQ",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 3329.94,
+        "velocity": 169.3
+    },
+    {
+        "bit_address": "407cb1",
+        "callsign": "RUK9NQ",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11323.32,
+        "velocity": 207.33
+    },
+    {
+        "bit_address": "407f1f",
+        "callsign": "RUK378R",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11262.36,
+        "velocity": 201.82
+    },
+    {
+        "bit_address": "3ce25a",
+        "callsign": "BID41B",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 6416.04,
+        "velocity": 149.19
+    },
+    {
+        "bit_address": "406ade",
+        "callsign": "EXS6DR",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10683.24,
+        "velocity": 205.68
+    },
+    {
+        "bit_address": "406ae8",
+        "callsign": "TOM8AN",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12313.92,
+        "velocity": 193.96
+    },
+    {
+        "bit_address": "3e2280",
+        "callsign": "DIEGM",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11818.62,
+        "velocity": 227.54
+    },
+    {
+        "bit_address": "406ae2",
+        "callsign": "EFW8AK",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11856.72,
+        "velocity": 194.78
+    },
+    {
+        "bit_address": "406ae3",
+        "callsign": "EFW47C",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11369.04,
+        "velocity": 210.51
+    },
+    {
+        "bit_address": "48c2b3",
+        "callsign": "RYR68UM",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11292.84,
+        "velocity": 230.46
+    },
+    {
+        "bit_address": "48c2b0",
+        "callsign": "RYR78MJ",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 10820.4,
+        "velocity": 239.28
+    },
+    {
+        "bit_address": "342396",
+        "callsign": "VLG3GZ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1897.38,
+        "velocity": 148.35
+    },
+    {
+        "bit_address": "48c2a6",
+        "callsign": "RYR8ST",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11170.92,
+        "velocity": 225.54
+    },
+    {
+        "bit_address": "48c2a3",
+        "callsign": "RYR71SE",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11376.66,
+        "velocity": 272.67
+    },
+    {
+        "bit_address": "406ac3",
+        "callsign": "EXS6K",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10698.48,
+        "velocity": 209.5
+    },
+    {
+        "bit_address": "45ab26",
+        "callsign": "JTD616",
+        "origin_country": "Denmark",
+        "on_ground": false,
+        "geo_altitude": 2362.2,
+        "velocity": 175.52
+    },
+    {
+        "bit_address": "407c6d",
+        "callsign": "EXS45K",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11323.32,
+        "velocity": 198.54
+    },
+    {
+        "bit_address": "3814fa",
+        "callsign": "13696R5B",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "48c129",
+        "callsign": "RYR368Y",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 8763,
+        "velocity": 200.77
+    },
+    {
+        "bit_address": "3444cb",
+        "callsign": "VLG43KE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9989.82,
+        "velocity": 199.63
+    },
+    {
+        "bit_address": "3444cc",
+        "callsign": "VLG7124",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10828.02,
+        "velocity": 280.49
+    },
+    {
+        "bit_address": "38163a",
+        "callsign": "ATR01EC",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 4998.72,
+        "velocity": 91.81
+    },
+    {
+        "bit_address": "44042f",
+        "callsign": "EJU48ZE",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 10507.98,
+        "velocity": 235.2
+    },
+    {
+        "bit_address": "34469a",
+        "callsign": "VLG1YG",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 685.8,
+        "velocity": 71.47
+    },
+    {
+        "bit_address": "46a5e3",
+        "callsign": "SEH921",
+        "origin_country": "Greece",
+        "on_ground": false,
+        "geo_altitude": 1417.32,
+        "velocity": 80
+    },
+    {
+        "bit_address": "344691",
+        "callsign": "VLG36EZ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10523.22,
+        "velocity": 243.18
+    },
+    {
+        "bit_address": "4cc53a",
+        "callsign": "ICE993",
+        "origin_country": "Iceland",
+        "on_ground": false,
+        "geo_altitude": 5318.76,
+        "velocity": 194.89
+    },
+    {
+        "bit_address": "4bb863",
+        "callsign": "PGT44JL",
+        "origin_country": "Turkey",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 5.66
+    },
+    {
+        "bit_address": "396a1b",
+        "callsign": "4Y13457",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4402b9",
+        "callsign": "EJU62QU",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11559.54,
+        "velocity": 258.59
+    },
+    {
+        "bit_address": "39cd33",
+        "callsign": "",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 8.23
+    },
+    {
+        "bit_address": "4402cd",
+        "callsign": "ONI78K",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 403.86,
+        "velocity": 52.83
+    },
+    {
+        "bit_address": "46b8af",
+        "callsign": "AEE739",
+        "origin_country": "Greece",
+        "on_ground": false,
+        "geo_altitude": 11155.68,
+        "velocity": 232.62
+    },
+    {
+        "bit_address": "48c220",
+        "callsign": "RYR10QZ",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 10553.7,
+        "velocity": 226.87
+    },
+    {
+        "bit_address": "342189",
+        "callsign": "IBE09AL",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1356.36,
+        "velocity": 117.73
+    },
+    {
+        "bit_address": "4b1815",
+        "callsign": "SWR1AB",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 11650.98,
+        "velocity": 204.38
+    },
+    {
+        "bit_address": "4952ca",
+        "callsign": "TAP754A",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10614.66,
+        "velocity": 192.11
+    },
+    {
+        "bit_address": "4952cd",
+        "callsign": "TAP67AM",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11231.88,
+        "velocity": 187.51
+    },
+    {
+        "bit_address": "4952cf",
+        "callsign": "TAP56HA",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 12092.94,
+        "velocity": 258.95
+    },
+    {
+        "bit_address": "4952c9",
+        "callsign": "TAP68HR",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10645.14,
+        "velocity": 197.27
+    },
+    {
+        "bit_address": "4952c4",
+        "callsign": "TAP44BR",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10675.62,
+        "velocity": 203.24
+    },
+    {
+        "bit_address": "4952ab",
+        "callsign": "TAP089",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11384.28,
+        "velocity": 256.31
+    },
+    {
+        "bit_address": "3c6666",
+        "callsign": "DLH87P",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10576.56,
+        "velocity": 238.82
+    },
+    {
+        "bit_address": "4952a4",
+        "callsign": "TAP117",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11391.9,
+        "velocity": 250.96
+    },
+    {
+        "bit_address": "3c6675",
+        "callsign": "DLH27N",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 2918.46,
+        "velocity": 127.61
+    },
+    {
+        "bit_address": "40812d",
+        "callsign": "EZY27JM",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11323.32,
+        "velocity": 198.23
+    },
+    {
+        "bit_address": "3c65d9",
+        "callsign": "DLH77E",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11300.46,
+        "velocity": 256.99
+    },
+    {
+        "bit_address": "aa9f76",
+        "callsign": "AVA019",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 11567.16,
+        "velocity": 265.24
+    },
+    {
+        "bit_address": "49530b",
+        "callsign": "TAP1703",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "49530c",
+        "callsign": "TAP36GS",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10957.56,
+        "velocity": 252.11
+    },
+    {
+        "bit_address": "3b7b79",
+        "callsign": "DRAGONF",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 259.08,
+        "velocity": 54.33
+    },
+    {
+        "bit_address": "3b7b77",
+        "callsign": "DRAGO33",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 160.02,
+        "velocity": 0
+    },
+    {
+        "bit_address": "495305",
+        "callsign": "TAP007",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 9837.42,
+        "velocity": 255.97
+    },
+    {
+        "bit_address": "3b7b89",
+        "callsign": "DRAGO13",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3b7b86",
+        "callsign": "MILAN73",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.46
+    },
+    {
+        "bit_address": "48597d",
+        "callsign": "TRA57R",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 12397.74,
+        "velocity": 205.7
+    },
+    {
+        "bit_address": "3b7b96",
+        "callsign": "DRAGONU",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 510.54,
+        "velocity": 62.5
+    },
+    {
+        "bit_address": "440cfe",
+        "callsign": "EJU97TU",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 9517.38,
+        "velocity": 210.61
+    },
+    {
+        "bit_address": "440cf8",
+        "callsign": "EJU64VT",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11666.22,
+        "velocity": 238.22
+    },
+    {
+        "bit_address": "3c674f",
+        "callsign": "DLH95J",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11506.2,
+        "velocity": 252.58
+    },
+    {
+        "bit_address": "3c542e",
+        "callsign": "BCS232P",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11247.12,
+        "velocity": 221.35
+    },
+    {
+        "bit_address": "40803c",
+        "callsign": "EXS1412",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10957.56,
+        "velocity": 200.42
+    },
+    {
+        "bit_address": "3c6717",
+        "callsign": "DLH460",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 12184.38,
+        "velocity": 257.29
+    },
+    {
+        "bit_address": "3c670f",
+        "callsign": "DLH504",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 12268.2,
+        "velocity": 259.8
+    },
+    {
+        "bit_address": "380bba",
+        "callsign": "",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4951cb",
+        "callsign": "TAP554M",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11544.3,
+        "velocity": 238.33
+    },
+    {
+        "bit_address": "4951cc",
+        "callsign": "TAP69D",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10584.18,
+        "velocity": 190.53
+    },
+    {
+        "bit_address": "348085",
+        "callsign": "AEA38MB",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 4.12
+    },
+    {
+        "bit_address": "3c7878",
+        "callsign": "CFG4PH",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11346.18,
+        "velocity": 204.82
+    },
+    {
+        "bit_address": "348055",
+        "callsign": "MNTR77",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1973.58,
+        "velocity": 60.27
+    },
+    {
+        "bit_address": "39e68d",
+        "callsign": "AFR19MD",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 5433.06,
+        "velocity": 191.92
+    },
+    {
+        "bit_address": "408262",
+        "callsign": "EXS5ZH",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 358.14,
+        "velocity": 63.79
+    },
+    {
+        "bit_address": "408260",
+        "callsign": "EXS8AH",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10424.16,
+        "velocity": 219.89
+    },
+    {
+        "bit_address": "39e683",
+        "callsign": "AFR96JA",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 189.84
+    },
+    {
+        "bit_address": "40823c",
+        "callsign": "EXS8KY",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11346.18,
+        "velocity": 218.88
+    },
+    {
+        "bit_address": "3c64a6",
+        "callsign": "DLH03A",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10607.04,
+        "velocity": 188.21
+    },
+    {
+        "bit_address": "3c64a8",
+        "callsign": "DLH03H",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 7094.22,
+        "velocity": 219.54
+    },
+    {
+        "bit_address": "0a0049",
+        "callsign": "DAH2004",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 8351.52,
+        "velocity": 206.87
+    },
+    {
+        "bit_address": "3c64ac",
+        "callsign": "DLH64E",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10332.72,
+        "velocity": 209.67
+    },
+    {
+        "bit_address": "3c64aa",
+        "callsign": "DLH73P",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 716.28,
+        "velocity": 71.94
+    },
+    {
+        "bit_address": "0a008a",
+        "callsign": "DAH1287",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 10706.1,
+        "velocity": 256.54
+    },
+    {
+        "bit_address": "0a008b",
+        "callsign": "DAH1184",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 11003.28,
+        "velocity": 243.54
+    },
+    {
+        "bit_address": "380e5a",
+        "callsign": "AIBBK4C",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "0a0075",
+        "callsign": "DAH1011",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 10668,
+        "velocity": 237.19
+    },
+    {
+        "bit_address": "4080e9",
+        "callsign": "BAW506",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10927.08,
+        "velocity": 264.32
+    },
+    {
+        "bit_address": "4080e2",
+        "callsign": "EXS9PC",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11879.58,
+        "velocity": 196.52
+    },
+    {
+        "bit_address": "494102",
+        "callsign": "NJE449L",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 3238.5,
+        "velocity": 129.82
+    },
+    {
+        "bit_address": "408181",
+        "callsign": "EZY56PE",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11346.18,
+        "velocity": 217.88
+    },
+    {
+        "bit_address": "40815c",
+        "callsign": "EZY68QC",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12184.38,
+        "velocity": 252.63
+    },
+    {
+        "bit_address": "44b430",
+        "callsign": "PGC36U",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 13258.8,
+        "velocity": 187.48
+    },
+    {
+        "bit_address": "3c6485",
+        "callsign": "DLH99A",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 9570.72,
+        "velocity": 213.97
+    },
+    {
+        "bit_address": "3c6427",
+        "callsign": "CFG4MF",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 5745.48,
+        "velocity": 192.08
+    },
+    {
+        "bit_address": "3c6433",
+        "callsign": "CFG5LC",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10736.58,
+        "velocity": 206.84
+    },
+    {
+        "bit_address": "4b161b",
+        "callsign": "SWR2BK",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 2583.18,
+        "velocity": 138.8
+    },
+    {
+        "bit_address": "4b1620",
+        "callsign": "EDW214A",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 11590.02,
+        "velocity": 255.37
+    },
+    {
+        "bit_address": "440c6f",
+        "callsign": "EJU48RY",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11026.14,
+        "velocity": 242.38
+    },
+    {
+        "bit_address": "495168",
+        "callsign": "EVE857",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11376.66,
+        "velocity": 252.07
+    },
+    {
+        "bit_address": "495154",
+        "callsign": "TAP764",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 9441.18,
+        "velocity": 195.17
+    },
+    {
+        "bit_address": "495152",
+        "callsign": "TAP83RS",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1363.98,
+        "velocity": 94.89
+    },
+    {
+        "bit_address": "aa9d48",
+        "callsign": "CMB187",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 11940.54,
+        "velocity": 229.93
+    },
+    {
+        "bit_address": "495148",
+        "callsign": "TAP14NC",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1280.16,
+        "velocity": 110.1
+    },
+    {
+        "bit_address": "440c36",
+        "callsign": "EJU95EG",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 9997.44,
+        "velocity": 204.48
+    },
+    {
+        "bit_address": "4b027f",
+        "callsign": "EJU95WF",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 12252.96,
+        "velocity": 236.16
+    },
+    {
+        "bit_address": "4006c3",
+        "callsign": "BAW2067",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11384.28,
+        "velocity": 255.24
+    },
+    {
+        "bit_address": "ab8862",
+        "callsign": "DAL169",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 9243.06,
+        "velocity": 231.58
+    },
+    {
+        "bit_address": "3991e0",
+        "callsign": "AFR56CM",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 0.0,
+        "velocity": 271.27
+    },
+    {
+        "bit_address": "3991b7",
+        "callsign": "FHENX",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 7459.98,
+        "velocity": 141.94
+    },
+    {
+        "bit_address": "3c7861",
+        "callsign": "CFG1KM",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11353.8,
+        "velocity": 201.96
+    },
+    {
+        "bit_address": "4951ca",
+        "callsign": "TAP9246",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 33.95
+    },
+    {
+        "bit_address": "4951d5",
+        "callsign": "TAP11EG",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 6697.98,
+        "velocity": 197.54
+    },
+    {
+        "bit_address": "4951d7",
+        "callsign": "TAP826",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 5547.36,
+        "velocity": 146.38
+    },
+    {
+        "bit_address": "4951d2",
+        "callsign": "TAP932",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10629.9,
+        "velocity": 192.44
+    },
+    {
+        "bit_address": "40097c",
+        "callsign": "BAW505",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10645.14,
+        "velocity": 206.06
+    },
+    {
+        "bit_address": "40095d",
+        "callsign": "BAW491",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11132.82,
+        "velocity": 177.51
+    },
+    {
+        "bit_address": "408033",
+        "callsign": "EXS8UB",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10751.82,
+        "velocity": 229.71
+    },
+    {
+        "bit_address": "392af0",
+        "callsign": "AFR78ZB",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10942.32,
+        "velocity": 252.7
+    },
+    {
+        "bit_address": "349107",
+        "callsign": "ECOXK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 944.88,
+        "velocity": 58.25
+    },
+    {
+        "bit_address": "440d6e",
+        "callsign": "EJU46WC",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11605.26,
+        "velocity": 257.68
+    },
+    {
+        "bit_address": "495297",
+        "callsign": "TAP541W",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10919.46,
+        "velocity": 264.5
+    },
+    {
+        "bit_address": "495290",
+        "callsign": "TAP36G",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10645.14,
+        "velocity": 189.18
+    },
+    {
+        "bit_address": "495292",
+        "callsign": "TAP86GM",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 3.86
+    },
+    {
+        "bit_address": "7105ab",
+        "callsign": "SVA372",
+        "origin_country": "Saudi Arabia",
+        "on_ground": false,
+        "geo_altitude": 11452.86,
+        "velocity": 259.15
+    },
+    {
+        "bit_address": "495218",
+        "callsign": "TAP1438",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1341.12,
+        "velocity": 112.27
+    },
+    {
+        "bit_address": "495219",
+        "callsign": "TAP10NL",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10934.7,
+        "velocity": 243.41
+    },
+    {
+        "bit_address": "495210",
+        "callsign": "TAP3841",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 3154.68,
+        "velocity": 139.53
+    },
+    {
+        "bit_address": "3490c3",
+        "callsign": "EAX4M",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 792.48,
+        "velocity": 61.95
+    },
+    {
+        "bit_address": "4ca9d4",
+        "callsign": "RYR8020",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 9441.18,
+        "velocity": 221.99
+    },
+    {
+        "bit_address": "4ca9a1",
+        "callsign": "NOS4248",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10782.3,
+        "velocity": 252.88
+    },
+    {
+        "bit_address": "47ba1d",
+        "callsign": "SAS4303",
+        "origin_country": "Norway",
+        "on_ground": false,
+        "geo_altitude": 10751.82,
+        "velocity": 283.91
+    },
+    {
+        "bit_address": "4841a9",
+        "callsign": "KLM97N",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 2247.9,
+        "velocity": 132.08
+    },
+    {
+        "bit_address": "490d0f",
+        "callsign": "NJE946T",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 13205.46,
+        "velocity": 214.7
+    },
+    {
+        "bit_address": "486897",
+        "callsign": "KLM48J",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3c0ca3",
+        "callsign": "TUI3C",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10896.6,
+        "velocity": 277.81
+    },
+    {
+        "bit_address": "4ca8d6",
+        "callsign": "RYR79JY",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11003.28,
+        "velocity": 256.86
+    },
+    {
+        "bit_address": "4ca8d9",
+        "callsign": "RYR54YM",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 9342.12,
+        "velocity": 233.75
+    },
+    {
+        "bit_address": "4ca8d5",
+        "callsign": "RYR51VX",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11567.16,
+        "velocity": 263.65
+    },
+    {
+        "bit_address": "3c0acb",
+        "callsign": "CFG5KA",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10431.78,
+        "velocity": 240.12
+    },
+    {
+        "bit_address": "4868f7",
+        "callsign": "KLM31H",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 10424.16,
+        "velocity": 291.96
+    },
+    {
+        "bit_address": "4868e2",
+        "callsign": "TRA78V",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 10767.06,
+        "velocity": 292.82
+    },
+    {
+        "bit_address": "3c7425",
+        "callsign": "TUI1HT",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11612.88,
+        "velocity": 261.32
+    },
+    {
+        "bit_address": "3c7422",
+        "callsign": "TUI7VC",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10782.3,
+        "velocity": 289.2
+    },
+    {
+        "bit_address": "3c7424",
+        "callsign": "TUI90X",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10911.84,
+        "velocity": 267.78
+    },
+    {
+        "bit_address": "495038",
+        "callsign": "TAP542U",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10035.54,
+        "velocity": 201.98
+    },
+    {
+        "bit_address": "7810b8",
+        "callsign": "CCA866",
+        "origin_country": "China",
+        "on_ground": false,
+        "geo_altitude": 10652.76,
+        "velocity": 235.76
+    },
+    {
+        "bit_address": "4ca857",
+        "callsign": "RYR61ED",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11628.12,
+        "velocity": 219.54
+    },
+    {
+        "bit_address": "390831",
+        "callsign": "CSR70R",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 1287.78,
+        "velocity": 43.92
+    },
+    {
+        "bit_address": "390837",
+        "callsign": "CSR38X",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 358.14,
+        "velocity": 39.38
+    },
+    {
+        "bit_address": "39082e",
+        "callsign": "CSR61O",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 1074.42,
+        "velocity": 58.72
+    },
+    {
+        "bit_address": "3c0c99",
+        "callsign": "TUI5E",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10751.82,
+        "velocity": 243.25
+    },
+    {
+        "bit_address": "4ca808",
+        "callsign": "RYR3GU",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 1706.88,
+        "velocity": 100.27
+    },
+    {
+        "bit_address": "4ca765",
+        "callsign": "RYR88SQ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10866.12,
+        "velocity": 276.85
+    },
+    {
+        "bit_address": "4ca766",
+        "callsign": "RYR87GA",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10980.42,
+        "velocity": 196.36
+    },
+    {
+        "bit_address": "4ca73f",
+        "callsign": "RYR4QQ",
+        "origin_country": "Ireland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 2.06
+    },
+    {
+        "bit_address": "4ca740",
+        "callsign": "RYR13MJ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11117.58,
+        "velocity": 175.7
+    },
+    {
+        "bit_address": "4ca741",
+        "callsign": "RYR85KZ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11148.06,
+        "velocity": 185.56
+    },
+    {
+        "bit_address": "491d83",
+        "callsign": "NJE342H",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 9235.44,
+        "velocity": 195.11
+    },
+    {
+        "bit_address": "c06120",
+        "callsign": "ACA835",
+        "origin_country": "Canada",
+        "on_ground": false,
+        "geo_altitude": 11315.7,
+        "velocity": 228.62
+    },
+    {
+        "bit_address": "3a4578",
+        "callsign": "FWI57Q",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11559.54,
+        "velocity": 262.88
+    },
+    {
+        "bit_address": "3cc253",
+        "callsign": "AWH96L",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 9319.26,
+        "velocity": 230.16
+    },
+    {
+        "bit_address": "4ca645",
+        "callsign": "RYR39BF",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11094.72,
+        "velocity": 240.33
+    },
+    {
+        "bit_address": "4ca625",
+        "callsign": "RYR8BC",
+        "origin_country": "Ireland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.46
+    },
+    {
+        "bit_address": "353604",
+        "callsign": "TUCAN37",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 4221.48,
+        "velocity": 127.19
+    },
+    {
+        "bit_address": "49d69a",
+        "callsign": "BOH812",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 13083.54,
+        "velocity": 219.26
+    },
+    {
+        "bit_address": "346188",
+        "callsign": "VLG98MT",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11605.26,
+        "velocity": 224.83
+    },
+    {
+        "bit_address": "3c4906",
+        "callsign": "EWG7YJ",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10363.2,
+        "velocity": 230.39
+    },
+    {
+        "bit_address": "424cd7",
+        "callsign": "MOVIE",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12367.26,
+        "velocity": 224.8
+    },
+    {
+        "bit_address": "347498",
+        "callsign": "NAY60JX",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 12.86
+    },
+    {
+        "bit_address": "407642",
+        "callsign": "TOM21G",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11643.36,
+        "velocity": 231.15
+    },
+    {
+        "bit_address": "346147",
+        "callsign": "IBE05WG",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10462.26,
+        "velocity": 178.75
+    },
+    {
+        "bit_address": "40768c",
+        "callsign": "EZY64FX",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11239.5,
+        "velocity": 193.79
+    },
+    {
+        "bit_address": "34744c",
+        "callsign": "VLG7YE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9227.82,
+        "velocity": 187.46
+    },
+    {
+        "bit_address": "347454",
+        "callsign": "IBE04FY",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3489.96,
+        "velocity": 179.69
+    },
+    {
+        "bit_address": "34754c",
+        "callsign": "IBS15SH",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10386.06,
+        "velocity": 257.68
+    },
+    {
+        "bit_address": "3c496d",
+        "callsign": "TUI5CG",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11018.52,
+        "velocity": 249.2
+    },
+    {
+        "bit_address": "3c496a",
+        "callsign": "TUI4D",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10896.6,
+        "velocity": 276.26
+    },
+    {
+        "bit_address": "c01723",
+        "callsign": "ACA823",
+        "origin_country": "Canada",
+        "on_ground": false,
+        "geo_altitude": 10370.82,
+        "velocity": 234.09
+    },
+    {
+        "bit_address": "300812",
+        "callsign": "IOZZF",
+        "origin_country": "Italy",
+        "on_ground": false,
+        "geo_altitude": 952.5,
+        "velocity": 41.11
+    },
+    {
+        "bit_address": "4cafc3",
+        "callsign": "RYR7VN",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11391.9,
+        "velocity": 259.73
+    },
+    {
+        "bit_address": "4cafd1",
+        "callsign": "RYR6671",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 7726.68,
+        "velocity": 223.8
+    },
+    {
+        "bit_address": "4cafb5",
+        "callsign": "RYR8RJ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 1028.7,
+        "velocity": 100.39
+    },
+    {
+        "bit_address": "4ab34f",
+        "callsign": "SELZOA",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 2491.74,
+        "velocity": 50.58
+    },
+    {
+        "bit_address": "4caff8",
+        "callsign": "RYR76RR",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 9486.9,
+        "velocity": 195.8
+    },
+    {
+        "bit_address": "3964ea",
+        "callsign": "TVF61HV",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11795.76,
+        "velocity": 190.39
+    },
+    {
+        "bit_address": "39a1a3",
+        "callsign": "FHIND",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 365.76,
+        "velocity": 40.52
+    },
+    {
+        "bit_address": "346298",
+        "callsign": "OARLI4",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1714.5,
+        "velocity": 52.71
+    },
+    {
+        "bit_address": "406445",
+        "callsign": "EZY35PX",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 7368.54,
+        "velocity": 219.72
+    },
+    {
+        "bit_address": "406444",
+        "callsign": "EZY3109",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12161.52,
+        "velocity": 252.04
+    },
+    {
+        "bit_address": "347588",
+        "callsign": "IBS1854",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10576.56,
+        "velocity": 190.19
+    },
+    {
+        "bit_address": "346350",
+        "callsign": "VOE6TH",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11109.96,
+        "velocity": 171.69
+    },
+    {
+        "bit_address": "4b1a2a",
+        "callsign": "EZS92WT",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10881.36,
+        "velocity": 225.71
+    },
+    {
+        "bit_address": "347650",
+        "callsign": "EAX4E",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2750.82,
+        "velocity": 65.18
+    },
+    {
+        "bit_address": "4b1a34",
+        "callsign": "EJU37CB",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10927.08,
+        "velocity": 262.64
+    },
+    {
+        "bit_address": "34630d",
+        "callsign": "ECNEQ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 739.14,
+        "velocity": 30.42
+    },
+    {
+        "bit_address": "4b1a27",
+        "callsign": "EZS78XQ",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 5920.74,
+        "velocity": 229.92
+    },
+    {
+        "bit_address": "4b1a29",
+        "callsign": "EJU58DG",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 11612.88,
+        "velocity": 238.95
+    },
+    {
+        "bit_address": "347646",
+        "callsign": "IBB19VY",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9776.46,
+        "velocity": 248.29
+    },
+    {
+        "bit_address": "40772d",
+        "callsign": "EZY75NE",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11910.06,
+        "velocity": 200.71
+    },
+    {
+        "bit_address": "40772e",
+        "callsign": "EZY18GP",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 262.55
+    },
+    {
+        "bit_address": "34760b",
+        "callsign": "SLM3004",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 4160.52,
+        "velocity": 166.45
+    },
+    {
+        "bit_address": "347615",
+        "callsign": "ECGRT",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 533.4,
+        "velocity": 52.08
+    },
+    {
+        "bit_address": "497cbd",
+        "callsign": "L6363",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 137.16,
+        "velocity": 30.19
+    },
+    {
+        "bit_address": "3461ce",
+        "callsign": "VOE1476",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2819.4,
+        "velocity": 152.33
+    },
+    {
+        "bit_address": "497cb3",
+        "callsign": "KOALA37",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 91.44,
+        "velocity": 26.68
+    },
+    {
+        "bit_address": "4d250d",
+        "callsign": "TEU7",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 6149.34,
+        "velocity": 231.21
+    },
+    {
+        "bit_address": "4d2502",
+        "callsign": "RYR4SM",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10858.5,
+        "velocity": 279.66
+    },
+    {
+        "bit_address": "4d2504",
+        "callsign": "RYR5ZC",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 266.7,
+        "velocity": 68.76
+    },
+    {
+        "bit_address": "4caee4",
+        "callsign": "RYR7ET",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10530.84,
+        "velocity": 187.34
+    },
+    {
+        "bit_address": "4caee5",
+        "callsign": "RYR5BU",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 2255.52,
+        "velocity": 119.66
+    },
+    {
+        "bit_address": "347295",
+        "callsign": "GES101N",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 5.92
+    },
+    {
+        "bit_address": "4d2543",
+        "callsign": "FJO72Q",
+        "origin_country": "Malta",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.06
+    },
+    {
+        "bit_address": "4caecb",
+        "callsign": "RYR1KK",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11567.16,
+        "velocity": 264.96
+    },
+    {
+        "bit_address": "348541",
+        "callsign": "AEA83VT",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1783.08,
+        "velocity": 110.55
+    },
+    {
+        "bit_address": "4caf26",
+        "callsign": "RYR77FK",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11574.78,
+        "velocity": 264.11
+    },
+    {
+        "bit_address": "348603",
+        "callsign": "ANE45ZG",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10233.66,
+        "velocity": 258.35
+    },
+    {
+        "bit_address": "4d23ba",
+        "callsign": "TEU01",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10523.22,
+        "velocity": 195.54
+    },
+    {
+        "bit_address": "4d23fa",
+        "callsign": "RYR58KG",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11094.72,
+        "velocity": 233.95
+    },
+    {
+        "bit_address": "4072c7",
+        "callsign": "EZY27RP",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11925.3,
+        "velocity": 196.78
+    },
+    {
+        "bit_address": "4072c8",
+        "callsign": "EZY42XC",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11658.6,
+        "velocity": 195.22
+    },
+    {
+        "bit_address": "4cadba",
+        "callsign": "RYR72CT",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11224.26,
+        "velocity": 235.26
+    },
+    {
+        "bit_address": "4d241f",
+        "callsign": "WMT2CJ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 1493.52,
+        "velocity": 137.09
+    },
+    {
+        "bit_address": "4cadc1",
+        "callsign": "RYR8WX",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11102.34,
+        "velocity": 240.61
+    },
+    {
+        "bit_address": "4d2449",
+        "callsign": "RYR5PH",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11658.6,
+        "velocity": 244.85
+    },
+    {
+        "bit_address": "4d2424",
+        "callsign": "WMT4771",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 8808.72,
+        "velocity": 227.29
+    },
+    {
+        "bit_address": "4cadfc",
+        "callsign": "RYR16JL",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 3893.82,
+        "velocity": 145.63
+    },
+    {
+        "bit_address": "39c5c6",
+        "callsign": "OYO2",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 9692.64,
+        "velocity": 155.1
+    },
+    {
+        "bit_address": "4cadf0",
+        "callsign": "RYR9UY",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11300.46,
+        "velocity": 200.93
+    },
+    {
+        "bit_address": "4d244a",
+        "callsign": "RYR86ZM",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11323.32,
+        "velocity": 261.7
+    },
+    {
+        "bit_address": "40751c",
+        "callsign": "EXS9H",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11628.12,
+        "velocity": 248.58
+    },
+    {
+        "bit_address": "346043",
+        "callsign": "VOE930",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 5577.84,
+        "velocity": 165.89
+    },
+    {
+        "bit_address": "4cadea",
+        "callsign": "ITY9762",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11483.34,
+        "velocity": 265.87
+    },
+    {
+        "bit_address": "4cadf4",
+        "callsign": "RYR49MZ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10507.98,
+        "velocity": 203.09
+    },
+    {
+        "bit_address": "4cadf7",
+        "callsign": "RYR63HY",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 3276.6,
+        "velocity": 168.96
+    },
+    {
+        "bit_address": "40757f",
+        "callsign": "EZY63WG",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11841.48,
+        "velocity": 186.36
+    },
+    {
+        "bit_address": "40756a",
+        "callsign": "EZY63TJ",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11887.2,
+        "velocity": 204.05
+    },
+    {
+        "bit_address": "34865a",
+        "callsign": "IPL63AK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 929.64,
+        "velocity": 39.95
+    },
+    {
+        "bit_address": "4d2493",
+        "callsign": "WMT1AR",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10736.58,
+        "velocity": 264.13
+    },
+    {
+        "bit_address": "34864e",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "34864f",
+        "callsign": "PVG695P",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11635.74,
+        "velocity": 203.75
+    },
+    {
+        "bit_address": "34864c",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.32
+    },
+    {
+        "bit_address": "4cae52",
+        "callsign": "RYR37VH",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11597.64,
+        "velocity": 207.25
+    },
+    {
+        "bit_address": "4cae6c",
+        "callsign": "RYR651N",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11529.06,
+        "velocity": 265.2
+    },
+    {
+        "bit_address": "39b329",
+        "callsign": "FHMZJ",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 754.38,
+        "velocity": 48.91
+    },
+    {
+        "bit_address": "39b326",
+        "callsign": "FHMZG",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 449.58,
+        "velocity": 40.77
+    },
+    {
+        "bit_address": "4cae96",
+        "callsign": "RYR50RD",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11033.76,
+        "velocity": 258.77
+    },
+    {
+        "bit_address": "4cae94",
+        "callsign": "RYR10KN",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11605.26,
+        "velocity": 213.96
+    },
+    {
+        "bit_address": "4073a0",
+        "callsign": "EZY24YQ",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11894.82,
+        "velocity": 193.96
+    },
+    {
+        "bit_address": "4cae5a",
+        "callsign": "RYR54XR",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11292.84,
+        "velocity": 263.01
+    },
+    {
+        "bit_address": "4d22c2",
+        "callsign": "RYR90YU",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10629.9,
+        "velocity": 227.8
+    },
+    {
+        "bit_address": "4cae64",
+        "callsign": "RYR887J",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 12176.76,
+        "velocity": 261.82
+    },
+    {
+        "bit_address": "4cae60",
+        "callsign": "RYR2SW",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 114.3,
+        "velocity": 65.48
+    },
+    {
+        "bit_address": "4cae6a",
+        "callsign": "RYR56QH",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 7703.82,
+        "velocity": 217.98
+    },
+    {
+        "bit_address": "4d22bc",
+        "callsign": "RYR98BM",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 3055.62,
+        "velocity": 140.57
+    },
+    {
+        "bit_address": "3472cc",
+        "callsign": "IBE09BW",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3497.58,
+        "velocity": 145.15
+    },
+    {
+        "bit_address": "39b331",
+        "callsign": "FHMZR",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4cae9a",
+        "callsign": "RYR2ZC",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10332.72,
+        "velocity": 254.55
+    },
+    {
+        "bit_address": "39b32f",
+        "callsign": "FHMZP",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 327.66,
+        "velocity": 29.74
+    },
+    {
+        "bit_address": "348397",
+        "callsign": "AYR1NB",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1074.42,
+        "velocity": 61.43
+    },
+    {
+        "bit_address": "348398",
+        "callsign": "AYR1AC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 609.6,
+        "velocity": 58.65
+    },
+    {
+        "bit_address": "4d2302",
+        "callsign": "RYR10HW",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11529.06,
+        "velocity": 267.78
+    },
+    {
+        "bit_address": "348383",
+        "callsign": "IBB396T",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11513.82,
+        "velocity": 263.82
+    },
+    {
+        "bit_address": "3c56ef",
+        "callsign": "EWG8181",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11125.2,
+        "velocity": 219.51
+    },
+    {
+        "bit_address": "4d2366",
+        "callsign": "ANE05QQ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 2811.78,
+        "velocity": 113.92
+    },
+    {
+        "bit_address": "4d2368",
+        "callsign": "RYR5VP",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11033.76,
+        "velocity": 216.92
+    },
+    {
+        "bit_address": "4d234c",
+        "callsign": "RYR4PJ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 4831.08,
+        "velocity": 186.43
+    },
+    {
+        "bit_address": "4d234e",
+        "callsign": "RYR45SG",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10888.98,
+        "velocity": 280.37
+    },
+    {
+        "bit_address": "4cace0",
+        "callsign": "RYR368V",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 8991.6,
+        "velocity": 197.26
+    },
+    {
+        "bit_address": "4d2349",
+        "callsign": "RYR55UW",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 7871.46,
+        "velocity": 239.72
+    },
+    {
+        "bit_address": "3b7f69",
+        "callsign": "TPON30",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 8580.12,
+        "velocity": 161.55
+    },
+    {
+        "bit_address": "4d236b",
+        "callsign": "RYR975U",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11109.96,
+        "velocity": 189.58
+    },
+    {
+        "bit_address": "348306",
+        "callsign": "IBB5705",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9608.82,
+        "velocity": 235.49
+    },
+    {
+        "bit_address": "348307",
+        "callsign": "IBB6GP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11689.08,
+        "velocity": 212.03
+    },
+    {
+        "bit_address": "348301",
+        "callsign": "FBY8D",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1089.66,
+        "velocity": 56.47
+    },
+    {
+        "bit_address": "4d2387",
+        "callsign": "RYR52ML",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11033.76,
+        "velocity": 237.74
+    },
+    {
+        "bit_address": "3c56f3",
+        "callsign": "EWG7NE",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10492.74,
+        "velocity": 238.66
+    },
+    {
+        "bit_address": "4d2384",
+        "callsign": "RYR73ZG",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 4541.52,
+        "velocity": 190.79
+    },
+    {
+        "bit_address": "4d228b",
+        "callsign": "RYR26GX",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10965.18,
+        "velocity": 207.61
+    },
+    {
+        "bit_address": "4083e6",
+        "callsign": "EZY65DY",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11590.02,
+        "velocity": 250.04
+    },
+    {
+        "bit_address": "4cad0f",
+        "callsign": "RYR224L",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11711.94,
+        "velocity": 184.94
+    },
+    {
+        "bit_address": "4070eb",
+        "callsign": "EXS4RA",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11353.8,
+        "velocity": 220.3
+    },
+    {
+        "bit_address": "4cad11",
+        "callsign": "RYR54GG",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 7071.36,
+        "velocity": 213.15
+    },
+    {
+        "bit_address": "3db512",
+        "callsign": "DGOVA",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 2133.6,
+        "velocity": 86.29
+    },
+    {
+        "bit_address": "3482d8",
+        "callsign": "VLG404P",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 205.74,
+        "velocity": 57.36
+    },
+    {
+        "bit_address": "4cad2a",
+        "callsign": "RYR2PZ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11330.94,
+        "velocity": 211.48
+    },
+    {
+        "bit_address": "4cad2b",
+        "callsign": "RYR8PR",
+        "origin_country": "Ireland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 9.26
+    },
+    {
+        "bit_address": "4cad54",
+        "callsign": "RYR9TH",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 7787.64,
+        "velocity": 203.22
+    },
+    {
+        "bit_address": "4083c0",
+        "callsign": "EZY89TK",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11879.58,
+        "velocity": 196.28
+    },
+    {
+        "bit_address": "4d21f0",
+        "callsign": "RYR92DQ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 12047.22,
+        "velocity": 250.62
+    },
+    {
+        "bit_address": "34718d",
+        "callsign": "LVL2610",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11239.5,
+        "velocity": 237.18
+    },
+    {
+        "bit_address": "485a86",
+        "callsign": "TFL2DW",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 8694.42,
+        "velocity": 207.74
+    },
+    {
+        "bit_address": "347195",
+        "callsign": "ECBVY",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.06
+    },
+    {
+        "bit_address": "34714a",
+        "callsign": "ECNQG4",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1325.88,
+        "velocity": 43.81
+    },
+    {
+        "bit_address": "4d2246",
+        "callsign": "RYR102V",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10668,
+        "velocity": 221.88
+    },
+    {
+        "bit_address": "4d2240",
+        "callsign": "RYR623F",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 267.77
+    },
+    {
+        "bit_address": "4d2211",
+        "callsign": "RYR42CE",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11231.88,
+        "velocity": 201.44
+    },
+    {
+        "bit_address": "4d226c",
+        "callsign": "RYR56RC",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11696.7,
+        "velocity": 189.74
+    },
+    {
+        "bit_address": "4d226a",
+        "callsign": "RYR4YY",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10850.88,
+        "velocity": 267.52
+    },
+    {
+        "bit_address": "4d225e",
+        "callsign": "RYR74CC",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 263.93
+    },
+    {
+        "bit_address": "4d227e",
+        "callsign": "RYR16EH",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11742.42,
+        "velocity": 206.11
+    },
+    {
+        "bit_address": "3c55c1",
+        "callsign": "EWG2KP",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 12169.14,
+        "velocity": 259.98
+    },
+    {
+        "bit_address": "4d2269",
+        "callsign": "RYR2TZ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 12123.42,
+        "velocity": 258.58
+    },
+    {
+        "bit_address": "34840a",
+        "callsign": "AEA92BN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11620.5,
+        "velocity": 244.18
+    },
+    {
+        "bit_address": "3c55c9",
+        "callsign": "EWG13NB",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11262.36,
+        "velocity": 249.24
+    },
+    {
+        "bit_address": "49329a",
+        "callsign": "NJE962Q",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 12740.64,
+        "velocity": 216.68
+    },
+    {
+        "bit_address": "348508",
+        "callsign": "VLG8036",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 6911.34,
+        "velocity": 180.9
+    },
+    {
+        "bit_address": "4cac54",
+        "callsign": "RYR9YT",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 8862.06,
+        "velocity": 188.73
+    },
+    {
+        "bit_address": "3483c9",
+        "callsign": "IBE6114",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 12527.28,
+        "velocity": 244.15
+    },
+    {
+        "bit_address": "408356",
+        "callsign": "EXS24D",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 9974.58,
+        "velocity": 227.11
+    },
+    {
+        "bit_address": "408352",
+        "callsign": "EXS3B",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11384.28,
+        "velocity": 216.73
+    },
+    {
+        "bit_address": "348190",
+        "callsign": "OARIQ5",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1432.56,
+        "velocity": 42.95
+    },
+    {
+        "bit_address": "38a11b",
+        "callsign": "FWZNZ",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "40837c",
+        "callsign": "EXS14H",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 5273.04,
+        "velocity": 175.18
+    },
+    {
+        "bit_address": "40836b",
+        "callsign": "EZY91EY",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11567.16,
+        "velocity": 264.14
+    },
+    {
+        "bit_address": "010146",
+        "callsign": "MSR754",
+        "origin_country": "Egypt",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 6.69
+    },
+    {
+        "bit_address": "408314",
+        "callsign": "TOM3JE",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 8084.82,
+        "velocity": 193.46
+    },
+    {
+        "bit_address": "3c54a4",
+        "callsign": "EWG77F",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10119.36,
+        "velocity": 216.67
+    },
+    {
+        "bit_address": "3c54a3",
+        "callsign": "EWG2247",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10561.32,
+        "velocity": 188.8
+    },
+    {
+        "bit_address": "3c54a2",
+        "callsign": "EWG2T",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10431.78,
+        "velocity": 240.49
+    },
+    {
+        "bit_address": "4d212d",
+        "callsign": "VJT938",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 12793.98,
+        "velocity": 248.54
+    },
+    {
+        "bit_address": "39d2b8",
+        "callsign": "FHUVY",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4d207d",
+        "callsign": "RYR4381",
+        "origin_country": "Malta",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.29
+    },
+    {
+        "bit_address": "4b18f3",
+        "callsign": "EDW245Z",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 7894.32,
+        "velocity": 212.5
+    },
+    {
+        "bit_address": "4b18fe",
+        "callsign": "EDW22",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10751.82,
+        "velocity": 288.59
+    },
+    {
+        "bit_address": "4b191a",
+        "callsign": "SWR64E",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10408.92,
+        "velocity": 263.73
+    },
+    {
+        "bit_address": "4caa5c",
+        "callsign": "RYR81MH",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11254.74,
+        "velocity": 225.33
+    },
+    {
+        "bit_address": "407183",
+        "callsign": "EXS1FM",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11369.04,
+        "velocity": 222.39
+    },
+    {
+        "bit_address": "4b194a",
+        "callsign": "SWR2AY",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 655.32,
+        "velocity": 80.62
+    },
+    {
+        "bit_address": "3c66ba",
+        "callsign": "OCN3Z",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11109.96,
+        "velocity": 243.96
+    },
+    {
+        "bit_address": "4d2007",
+        "callsign": "WMT2306",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11277.6,
+        "velocity": 224.21
+    },
+    {
+        "bit_address": "3c66e6",
+        "callsign": "OCN7E",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10759.44,
+        "velocity": 235.29
+    },
+    {
+        "bit_address": "3c79b9",
+        "callsign": "CFG5ET",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10759.44,
+        "velocity": 210.03
+    },
+    {
+        "bit_address": "348205",
+        "callsign": "VLG2VN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8587.74,
+        "velocity": 202.1
+    },
+    {
+        "bit_address": "348203",
+        "callsign": "VLG1221",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8221.98,
+        "velocity": 201.98
+    },
+    {
+        "bit_address": "348204",
+        "callsign": "VLG1NZ",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3c79c1",
+        "callsign": "SDR34DC",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10744.2,
+        "velocity": 220.04
+    },
+    {
+        "bit_address": "4d2015",
+        "callsign": "OSPREY3",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 1112.52,
+        "velocity": 62.27
+    },
+    {
+        "bit_address": "3c66b2",
+        "callsign": "OCN93Z",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11193.78,
+        "velocity": 231.86
+    },
+    {
+        "bit_address": "4b17fc",
+        "callsign": "SWR56Y",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10370.82,
+        "velocity": 221.08
+    },
+    {
+        "bit_address": "4b17fd",
+        "callsign": "SWR2093",
+        "origin_country": "Switzerland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 6.94
+    },
+    {
+        "bit_address": "39982e",
+        "callsign": "FHGBO",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 8.23
+    },
+    {
+        "bit_address": "398568",
+        "callsign": "HOP95ZY",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 708.66,
+        "velocity": 71.92
+    },
+    {
+        "bit_address": "511170",
+        "callsign": "MBU6CQ",
+        "origin_country": "Estonia",
+        "on_ground": false,
+        "geo_altitude": 11338.56,
+        "velocity": 219.25
+    },
+    {
+        "bit_address": "4aca99",
+        "callsign": "NOZ1702",
+        "origin_country": "Sweden",
+        "on_ground": false,
+        "geo_altitude": 11529.06,
+        "velocity": 267.56
+    },
+    {
+        "bit_address": "471f30",
+        "callsign": "WZZ4ZJ",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 10721.34,
+        "velocity": 271.5
+    },
+    {
+        "bit_address": "344503",
+        "callsign": "IBE07DE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 4434.84,
+        "velocity": 159.3
+    },
+    {
+        "bit_address": "3453cc",
+        "callsign": "OVA005",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 28.29
+    },
+    {
+        "bit_address": "3453c1",
+        "callsign": "AEA84CA",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10287,
+        "velocity": 190.64
+    },
+    {
+        "bit_address": "440030",
+        "callsign": "EJU69WF",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 2537.46,
+        "velocity": 121.98
+    },
+    {
+        "bit_address": "345592",
+        "callsign": "CNF547L",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 708.66,
+        "velocity": 59.32
+    },
+    {
+        "bit_address": "896175",
+        "callsign": "UAE256",
+        "origin_country": "United Arab Emirates",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 8.75
+    },
+    {
+        "bit_address": "40690a",
+        "callsign": "EZY29LT",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10599.42,
+        "velocity": 215.61
+    },
+    {
+        "bit_address": "471dba",
+        "callsign": "WZZ8133",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 10728.96,
+        "velocity": 274.83
+    },
+    {
+        "bit_address": "34304f",
+        "callsign": "ECKJQ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1592.58,
+        "velocity": 93.96
+    },
+    {
+        "bit_address": "34568f",
+        "callsign": "NAY38BV",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1356.36,
+        "velocity": 81.8
+    },
+    {
+        "bit_address": "34568c",
+        "callsign": "VOE7RG",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11148.06,
+        "velocity": 189.35
+    },
+    {
+        "bit_address": "344341",
+        "callsign": "AEA23LV",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1760.22,
+        "velocity": 106.38
+    },
+    {
+        "bit_address": "3571d5",
+        "callsign": "MRL11",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2263.14,
+        "velocity": 126.37
+    },
+    {
+        "bit_address": "44cdcc",
+        "callsign": "BEL3HE",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 8945.88,
+        "velocity": 214.62
+    },
+    {
+        "bit_address": "020139",
+        "callsign": "RAM720P",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 196.25
+    },
+    {
+        "bit_address": "34658a",
+        "callsign": "ECNIK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 502.92,
+        "velocity": 44.05
+    },
+    {
+        "bit_address": "02019d",
+        "callsign": "MAC391",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 6979.92,
+        "velocity": 173.09
+    },
+    {
+        "bit_address": "345319",
+        "callsign": "IBE03CK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11597.64,
+        "velocity": 243.24
+    },
+    {
+        "bit_address": "34660d",
+        "callsign": "VOE9KL",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8221.98,
+        "velocity": 192.83
+    },
+    {
+        "bit_address": "3571c5",
+        "callsign": "MRL12",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2232.66,
+        "velocity": 126.02
+    },
+    {
+        "bit_address": "3571c9",
+        "callsign": "MRL22",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2247.9,
+        "velocity": 130.33
+    },
+    {
+        "bit_address": "3465d8",
+        "callsign": "VOE5BN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 838.2,
+        "velocity": 78.61
+    },
+    {
+        "bit_address": "39a39b",
+        "callsign": "AIB101",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 1668.78,
+        "velocity": 130.55
+    },
+    {
+        "bit_address": "3c49ce",
+        "callsign": "EWG7CK",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10424.16,
+        "velocity": 226.16
+    },
+    {
+        "bit_address": "34768b",
+        "callsign": "FYS21FT",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "347695",
+        "callsign": "VLG5BK",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "347690",
+        "callsign": "VLG18QC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8801.1,
+        "velocity": 200
+    },
+    {
+        "bit_address": "346456",
+        "callsign": "IBE0125",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 7056.12,
+        "velocity": 235.86
+    },
+    {
+        "bit_address": "400f99",
+        "callsign": "BAW372",
+        "origin_country": "United Kingdom",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 11.83
+    },
+    {
+        "bit_address": "491115",
+        "callsign": "RVP265",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 670.56,
+        "velocity": 51.14
+    },
+    {
+        "bit_address": "4d0216",
+        "callsign": "SVW09PO",
+        "origin_country": "Luxembourg",
+        "on_ground": false,
+        "geo_altitude": 12542.52,
+        "velocity": 275.5
+    },
+    {
+        "bit_address": "3c48ee",
+        "callsign": "EWG3NF",
+        "origin_country": "Germany",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 2.31
+    },
+    {
+        "bit_address": "497fa1",
+        "callsign": "BLACK33",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 129.54,
+        "velocity": 22.73
+    },
+    {
+        "bit_address": "4078ef",
+        "callsign": "EZY94FM",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11605.26,
+        "velocity": 242.51
+    },
+    {
+        "bit_address": "0201a2",
+        "callsign": "RAM716X",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 8862.06,
+        "velocity": 190.42
+    },
+    {
+        "bit_address": "406666",
+        "callsign": "EZY74MZ",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10690.86,
+        "velocity": 268.34
+    },
+    {
+        "bit_address": "345218",
+        "callsign": "AEA7153",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2156.46,
+        "velocity": 116.13
+    },
+    {
+        "bit_address": "3450ca",
+        "callsign": "CNF215",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 4175.76,
+        "velocity": 135.69
+    },
+    {
+        "bit_address": "502daa",
+        "callsign": "BTI7MW",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 10797.54,
+        "velocity": 231.43
+    },
+    {
+        "bit_address": "502da9",
+        "callsign": "BTI762",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 11269.98,
+        "velocity": 220.17
+    },
+    {
+        "bit_address": "717010",
+        "callsign": "SVA220",
+        "origin_country": "Saudi Arabia",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 4.37
+    },
+    {
+        "bit_address": "49d420",
+        "callsign": "TVS3FH",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 10789.92,
+        "velocity": 228.18
+    },
+    {
+        "bit_address": "502d95",
+        "callsign": "ASL48D",
+        "origin_country": "Latvia",
+        "on_ground": false,
+        "geo_altitude": 11841.48,
+        "velocity": 222.31
+    },
+    {
+        "bit_address": "39bea2",
+        "callsign": "FHPVC",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 2316.48,
+        "velocity": 87.46
+    },
+    {
+        "bit_address": "744823",
+        "callsign": "RJA108",
+        "origin_country": "Jordan",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4ba915",
+        "callsign": "THY6CA",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 6591.3,
+        "velocity": 208.69
+    },
+    {
+        "bit_address": "406b80",
+        "callsign": "EFW8ZT",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10713.72,
+        "velocity": 204.83
+    },
+    {
+        "bit_address": "3c0936",
+        "callsign": "SDR34KB",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10721.34,
+        "velocity": 208.27
+    },
+    {
+        "bit_address": "39cea3",
+        "callsign": "TVF25BV",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 6667.5,
+        "velocity": 177.94
+    },
+    {
+        "bit_address": "406c80",
+        "callsign": "EXS93C",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11711.94,
+        "velocity": 192.67
+    },
+    {
+        "bit_address": "4402e2",
+        "callsign": "OEFSR",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 12489.18,
+        "velocity": 197.17
+    },
+    {
+        "bit_address": "4cc573",
+        "callsign": "ICE955",
+        "origin_country": "Iceland",
+        "on_ground": false,
+        "geo_altitude": 7680.96,
+        "velocity": 187.94
+    },
+    {
+        "bit_address": "4952d2",
+        "callsign": "TAP42LV",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 1089.66,
+        "velocity": 123.08
+    },
+    {
+        "bit_address": "4952d0",
+        "callsign": "TAP1242",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 5638.8,
+        "velocity": 170.25
+    },
+    {
+        "bit_address": "4952c1",
+        "callsign": "TAP1929",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 10.29
+    },
+    {
+        "bit_address": "48597e",
+        "callsign": "TRA40E",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 11658.6,
+        "velocity": 240.86
+    },
+    {
+        "bit_address": "4951ce",
+        "callsign": "TAP931L",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10744.2,
+        "velocity": 264.1
+    },
+    {
+        "bit_address": "348084",
+        "callsign": "AEA063",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 11.32
+    },
+    {
+        "bit_address": "40820e",
+        "callsign": "EXS38X",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11346.18,
+        "velocity": 216.63
+    },
+    {
+        "bit_address": "3c786b",
+        "callsign": "CFG3MV",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11894.82,
+        "velocity": 190.49
+    },
+    {
+        "bit_address": "0a0093",
+        "callsign": "DAH1044",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 8503.92,
+        "velocity": 225.6
+    },
+    {
+        "bit_address": "39d303",
+        "callsign": "TVF37YX",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 9730.74,
+        "velocity": 230.62
+    },
+    {
+        "bit_address": "3c6428",
+        "callsign": "CFG7LE",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10927.08,
+        "velocity": 223.04
+    },
+    {
+        "bit_address": "49514d",
+        "callsign": "TAP35BL",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 4427.22,
+        "velocity": 147.14
+    },
+    {
+        "bit_address": "49514f",
+        "callsign": "TAP90EH",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 6.43
+    },
+    {
+        "bit_address": "3991e4",
+        "callsign": "AFR35LA",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 9.26
+    },
+    {
+        "bit_address": "408034",
+        "callsign": "EXS6H",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 9075.42,
+        "velocity": 205.96
+    },
+    {
+        "bit_address": "49529a",
+        "callsign": "TAP02MR",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 2636.52,
+        "velocity": 126.13
+    },
+    {
+        "bit_address": "4baacf",
+        "callsign": "THY8YT",
+        "origin_country": "Turkey",
+        "on_ground": false,
+        "geo_altitude": 11681.46,
+        "velocity": 199.61
+    },
+    {
+        "bit_address": "4b012b",
+        "callsign": "IMX414F",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 6355.08,
+        "velocity": 174.08
+    },
+    {
+        "bit_address": "3c0ac5",
+        "callsign": "CFG512",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10706.1,
+        "velocity": 270.26
+    },
+    {
+        "bit_address": "4b7fdf",
+        "callsign": "DRAGN41",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 807.72,
+        "velocity": 54.26
+    },
+    {
+        "bit_address": "4b7fde",
+        "callsign": "DRAGN42",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 708.66,
+        "velocity": 52.65
+    },
+    {
+        "bit_address": "4b7fdd",
+        "callsign": "DRAGN43",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 792.48,
+        "velocity": 55.92
+    },
+    {
+        "bit_address": "45d064",
+        "callsign": "VKG215",
+        "origin_country": "Denmark",
+        "on_ground": false,
+        "geo_altitude": 6027.42,
+        "velocity": 206.31
+    },
+    {
+        "bit_address": "45d06e",
+        "callsign": "",
+        "origin_country": "Denmark",
+        "on_ground": false,
+        "geo_altitude": 5753.1,
+        "velocity": 196.25
+    },
+    {
+        "bit_address": "390839",
+        "callsign": "CSR62Z",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 662.94,
+        "velocity": 58.87
+    },
+    {
+        "bit_address": "490d88",
+        "callsign": "NJE233G",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11551.92,
+        "velocity": 256.67
+    },
+    {
+        "bit_address": "4ca7b6",
+        "callsign": "RYR4009",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11795.76,
+        "velocity": 204.1
+    },
+    {
+        "bit_address": "484166",
+        "callsign": "KLM61M",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 10797.54,
+        "velocity": 254.07
+    },
+    {
+        "bit_address": "49d630",
+        "callsign": "ELI30A",
+        "origin_country": "Czech Republic",
+        "on_ground": false,
+        "geo_altitude": 13754.1,
+        "velocity": 205.54
+    },
+    {
+        "bit_address": "e4818a",
+        "callsign": "TAM8121",
+        "origin_country": "Brazil",
+        "on_ground": false,
+        "geo_altitude": 9814.56,
+        "velocity": 258.82
+    },
+    {
+        "bit_address": "346182",
+        "callsign": "ANE2493",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3078.48,
+        "velocity": 132.58
+    },
+    {
+        "bit_address": "34615a",
+        "callsign": "AEA097",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.77
+    },
+    {
+        "bit_address": "346146",
+        "callsign": "IBE0307",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1333.5,
+        "velocity": 95.33
+    },
+    {
+        "bit_address": "3c4969",
+        "callsign": "TUI23T",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10165.08,
+        "velocity": 272.41
+    },
+    {
+        "bit_address": "34750b",
+        "callsign": "AEA58NJ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 7993.38,
+        "velocity": 209.76
+    },
+    {
+        "bit_address": "ad10f0",
+        "callsign": "N941AS",
+        "origin_country": "United States",
+        "on_ground": false,
+        "geo_altitude": 1417.32,
+        "velocity": 50.42
+    },
+    {
+        "bit_address": "4074b5",
+        "callsign": "EZY52EQ",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11330.94,
+        "velocity": 205.01
+    },
+    {
+        "bit_address": "4cafc4",
+        "callsign": "RYR9BP",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 9471.66,
+        "velocity": 215.15
+    },
+    {
+        "bit_address": "4cafd2",
+        "callsign": "RYR81ZZ",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10736.58,
+        "velocity": 285.12
+    },
+    {
+        "bit_address": "4caff7",
+        "callsign": "RYR139E",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 7955.28,
+        "velocity": 192.43
+    },
+    {
+        "bit_address": "34629a",
+        "callsign": "IBB80EM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11643.36,
+        "velocity": 217.47
+    },
+    {
+        "bit_address": "3964f0",
+        "callsign": "TVF67CD",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10134.6,
+        "velocity": 258.14
+    },
+    {
+        "bit_address": "359643",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2255.52,
+        "velocity": 125.94
+    },
+    {
+        "bit_address": "35964a",
+        "callsign": "MRL14",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2232.66,
+        "velocity": 126.37
+    },
+    {
+        "bit_address": "4b1a2b",
+        "callsign": "EJU18YT",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 3375.66,
+        "velocity": 172.13
+    },
+    {
+        "bit_address": "4b1a28",
+        "callsign": "EZS68KR",
+        "origin_country": "Switzerland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 10.8
+    },
+    {
+        "bit_address": "3461cb",
+        "callsign": "IBE0312",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 12763.5,
+        "velocity": 256.52
+    },
+    {
+        "bit_address": "4d253b",
+        "callsign": "EWG75K",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 9471.66,
+        "velocity": 230.08
+    },
+    {
+        "bit_address": "348595",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2110.74,
+        "velocity": 57.8
+    },
+    {
+        "bit_address": "348593",
+        "callsign": "ECOSC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1562.1,
+        "velocity": 44.16
+    },
+    {
+        "bit_address": "347258",
+        "callsign": "VOE99DQ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3489.96,
+        "velocity": 124.21
+    },
+    {
+        "bit_address": "347307",
+        "callsign": "AEA17QN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 5684.52,
+        "velocity": 160
+    },
+    {
+        "bit_address": "347306",
+        "callsign": "AEA57CL",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8420.1,
+        "velocity": 209.81
+    },
+    {
+        "bit_address": "400b84",
+        "callsign": "BAW483Z",
+        "origin_country": "United Kingdom",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.2
+    },
+    {
+        "bit_address": "4d23b6",
+        "callsign": "ANE16CW",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 1196.34,
+        "velocity": 81.02
+    },
+    {
+        "bit_address": "348609",
+        "callsign": "AEA83DJ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2049.78,
+        "velocity": 136.55
+    },
+    {
+        "bit_address": "4d23fd",
+        "callsign": "RYR85EB",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 237.57
+    },
+    {
+        "bit_address": "3485c5",
+        "callsign": "AEA36LY",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3025.14,
+        "velocity": 141.95
+    },
+    {
+        "bit_address": "45c86b",
+        "callsign": "",
+        "origin_country": "Denmark",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 8.75
+    },
+    {
+        "bit_address": "4d2448",
+        "callsign": "WZZ64QT",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11666.22,
+        "velocity": 236.86
+    },
+    {
+        "bit_address": "346083",
+        "callsign": "AEA1047",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 7673.34,
+        "velocity": 175.7
+    },
+    {
+        "bit_address": "40753c",
+        "callsign": "EXS2N",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10744.2,
+        "velocity": 225.33
+    },
+    {
+        "bit_address": "346056",
+        "callsign": "NAY3CG",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 12.35
+    },
+    {
+        "bit_address": "4d2465",
+        "callsign": "ANE91WJ",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 2834.64,
+        "velocity": 90.36
+    },
+    {
+        "bit_address": "34864b",
+        "callsign": "FYS41VK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 822.96,
+        "velocity": 48.04
+    },
+    {
+        "bit_address": "424c4d",
+        "callsign": "MDANS",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 12664.44,
+        "velocity": 297.78
+    },
+    {
+        "bit_address": "4cae57",
+        "callsign": "RYR43ZR",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11506.2,
+        "velocity": 267.03
+    },
+    {
+        "bit_address": "4cae32",
+        "callsign": "EIN7LC",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10972.8,
+        "velocity": 250.44
+    },
+    {
+        "bit_address": "4cae93",
+        "callsign": "RYR7YH",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11239.5,
+        "velocity": 226.85
+    },
+    {
+        "bit_address": "3472c9",
+        "callsign": "IBS16XU",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11666.22,
+        "velocity": 225.04
+    },
+    {
+        "bit_address": "348399",
+        "callsign": "ECOLR",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 929.64,
+        "velocity": 36.04
+    },
+    {
+        "bit_address": "4d2367",
+        "callsign": "ANE19NB",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 4564.38,
+        "velocity": 114.29
+    },
+    {
+        "bit_address": "348359",
+        "callsign": "ECONE",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 807.72,
+        "velocity": 34.06
+    },
+    {
+        "bit_address": "4d2389",
+        "callsign": "FJO64J",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 9090.66,
+        "velocity": 250.73
+    },
+    {
+        "bit_address": "3c56f0",
+        "callsign": "EWG5NM",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10485.12,
+        "velocity": 241.57
+    },
+    {
+        "bit_address": "4d2385",
+        "callsign": "RYR9HK",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 2613.66,
+        "velocity": 130.67
+    },
+    {
+        "bit_address": "348412",
+        "callsign": "AEA35JM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9517.38,
+        "velocity": 193.6
+    },
+    {
+        "bit_address": "39995b",
+        "callsign": "FWINS",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 5052.06,
+        "velocity": 116.63
+    },
+    {
+        "bit_address": "4c01f4",
+        "callsign": "ASL11R",
+        "origin_country": "Serbia",
+        "on_ground": false,
+        "geo_altitude": 10629.9,
+        "velocity": 216.63
+    },
+    {
+        "bit_address": "4d21fd",
+        "callsign": "RYR94EU",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 8382,
+        "velocity": 215.1
+    },
+    {
+        "bit_address": "3986a0",
+        "callsign": "FHBVA",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 495.3,
+        "velocity": 56.47
+    },
+    {
+        "bit_address": "3003d0",
+        "callsign": "SSR88MP",
+        "origin_country": "Italy",
+        "on_ground": false,
+        "geo_altitude": 10607.04,
+        "velocity": 224.67
+    },
+    {
+        "bit_address": "4d2237",
+        "callsign": "RYR29ML",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11445.24,
+        "velocity": 276.57
+    },
+    {
+        "bit_address": "348447",
+        "callsign": "ECDKC",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 0.0,
+        "velocity": 48.55
+    },
+    {
+        "bit_address": "4cac23",
+        "callsign": "RYR42DP",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 9974.58,
+        "velocity": 249.58
+    },
+    {
+        "bit_address": "4d2134",
+        "callsign": "VJT437",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 13205.46,
+        "velocity": 236.17
+    },
+    {
+        "bit_address": "4b18b9",
+        "callsign": "EDW201T",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 8221.98,
+        "velocity": 232.2
+    },
+    {
+        "bit_address": "3e1a54",
+        "callsign": "PAV643H",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 1310.64,
+        "velocity": 55.6
+    },
+    {
+        "bit_address": "4b18f5",
+        "callsign": "EDW106",
+        "origin_country": "Switzerland",
+        "on_ground": false,
+        "geo_altitude": 10675.62,
+        "velocity": 252.49
+    },
+    {
+        "bit_address": "380dda",
+        "callsign": "13744AT2",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "40717d",
+        "callsign": "EXS75E",
+        "origin_country": "United Kingdom",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "40717b",
+        "callsign": "EXS8KD",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 3619.5,
+        "velocity": 176.95
+    },
+    {
+        "bit_address": "4b194c",
+        "callsign": "SWR4TD",
+        "origin_country": "Switzerland",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3c66e8",
+        "callsign": "OCN2058",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10576.56,
+        "velocity": 235.18
+    },
+    {
+        "bit_address": "4d201f",
+        "callsign": "WMT319",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10165.08,
+        "velocity": 264.15
+    },
+    {
+        "bit_address": "4082cd",
+        "callsign": "TOM6HT",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 9692.64,
+        "velocity": 223.51
+    },
+    {
+        "bit_address": "3481c3",
+        "callsign": "OARIX5",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1112.52,
+        "velocity": 34.87
+    },
+    {
+        "bit_address": "511188",
+        "callsign": "MBU3BP",
+        "origin_country": "Estonia",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3455d7",
+        "callsign": "VOE2359",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 5173.98,
+        "velocity": 195.19
+    },
+    {
+        "bit_address": "3455c1",
+        "callsign": "IBE0305",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1150.62,
+        "velocity": 95.26
+    },
+    {
+        "bit_address": "51119a",
+        "callsign": "CFG5WM",
+        "origin_country": "Estonia",
+        "on_ground": false,
+        "geo_altitude": 11277.6,
+        "velocity": 183.14
+    },
+    {
+        "bit_address": "440389",
+        "callsign": "EJU45RT",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11269.98,
+        "velocity": 250.83
+    },
+    {
+        "bit_address": "471e5e",
+        "callsign": "WMT7545",
+        "origin_country": "Hungary",
+        "on_ground": false,
+        "geo_altitude": 3573.78,
+        "velocity": 154.61
+    },
+    {
+        "bit_address": "345645",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10736.58,
+        "velocity": 222.06
+    },
+    {
+        "bit_address": "02010d",
+        "callsign": "MAC835",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 4953,
+        "velocity": 165.04
+    },
+    {
+        "bit_address": "020118",
+        "callsign": "MAC493",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 8008.62,
+        "velocity": 201.67
+    },
+    {
+        "bit_address": "44cdcf",
+        "callsign": "BEL3KK",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 10134.6,
+        "velocity": 274.53
+    },
+    {
+        "bit_address": "34529a",
+        "callsign": "AEA89HM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2598.42,
+        "velocity": 118.68
+    },
+    {
+        "bit_address": "02012c",
+        "callsign": "RAM727",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10805.16,
+        "velocity": 277.57
+    },
+    {
+        "bit_address": "020145",
+        "callsign": "MAC385",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 7444.74,
+        "velocity": 184.28
+    },
+    {
+        "bit_address": "8963db",
+        "callsign": "UAE192",
+        "origin_country": "United Arab Emirates",
+        "on_ground": false,
+        "geo_altitude": 662.94,
+        "velocity": 104.71
+    },
+    {
+        "bit_address": "020058",
+        "callsign": "RAM940J",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10165.08,
+        "velocity": 224.71
+    },
+    {
+        "bit_address": "3475da",
+        "callsign": "VLG52UH",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 11300.46,
+        "velocity": 259.84
+    },
+    {
+        "bit_address": "4077bb",
+        "callsign": "EXS8MU",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 3009.9,
+        "velocity": 145.84
+    },
+    {
+        "bit_address": "40780e",
+        "callsign": "BAW425",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 1242.06,
+        "velocity": 97.53
+    },
+    {
+        "bit_address": "345107",
+        "callsign": "VLG1ER",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "346408",
+        "callsign": "EAX5C",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 655.32,
+        "velocity": 33.85
+    },
+    {
+        "bit_address": "388f3b",
+        "callsign": "AIB03FR",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "44cd63",
+        "callsign": "OOSKC2",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 998.22,
+        "velocity": 62.27
+    },
+    {
+        "bit_address": "345212",
+        "callsign": "VLG33XR",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "06a2f5",
+        "callsign": "QTR41A",
+        "origin_country": "Qatar",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.72
+    },
+    {
+        "bit_address": "407eec",
+        "callsign": "EZY97AD",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11529.06,
+        "velocity": 262.17
+    },
+    {
+        "bit_address": "3e377e",
+        "callsign": "PAV631",
+        "origin_country": "Germany",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.03
+    },
+    {
+        "bit_address": "342592",
+        "callsign": "VLG1UJ",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 8.23
+    },
+    {
+        "bit_address": "4ca27c",
+        "callsign": "RYR2RD",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11452.86,
+        "velocity": 267.7
+    },
+    {
+        "bit_address": "341049",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.46
+    },
+    {
+        "bit_address": "343385",
+        "callsign": "IBS15LP",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8252.46,
+        "velocity": 204.35
+    },
+    {
+        "bit_address": "4402e8",
+        "callsign": "EJU51BM",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 10652.76,
+        "velocity": 252.29
+    },
+    {
+        "bit_address": "495308",
+        "callsign": "TAP553R",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 10675.62,
+        "velocity": 275.6
+    },
+    {
+        "bit_address": "44a015",
+        "callsign": "OOH89",
+        "origin_country": "Belgium",
+        "on_ground": false,
+        "geo_altitude": 0.0,
+        "velocity": 60.78
+    },
+    {
+        "bit_address": "39e68e",
+        "callsign": "AFR42JL",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10728.96,
+        "velocity": 288.36
+    },
+    {
+        "bit_address": "0a0076",
+        "callsign": "",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 2674.62,
+        "velocity": 146.62
+    },
+    {
+        "bit_address": "3981e4",
+        "callsign": "TJT36WP",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 4564.38,
+        "velocity": 141.38
+    },
+    {
+        "bit_address": "3c7989",
+        "callsign": "CFG3KE",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10873.74,
+        "velocity": 236.21
+    },
+    {
+        "bit_address": "39d307",
+        "callsign": "TVF95UQ",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10706.1,
+        "velocity": 287.86
+    },
+    {
+        "bit_address": "4951d6",
+        "callsign": "TAP571",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11490.96,
+        "velocity": 264.97
+    },
+    {
+        "bit_address": "495268",
+        "callsign": "RZO125",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 2743.2,
+        "velocity": 175.55
+    },
+    {
+        "bit_address": "7824de",
+        "callsign": "CSC315",
+        "origin_country": "China",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.54
+    },
+    {
+        "bit_address": "3b77db",
+        "callsign": "CEV4521",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 198.12,
+        "velocity": 0
+    },
+    {
+        "bit_address": "3473c8",
+        "callsign": "ECNYK",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1021.08,
+        "velocity": 41.68
+    },
+    {
+        "bit_address": "346199",
+        "callsign": "SWT186",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 2.06
+    },
+    {
+        "bit_address": "34750a",
+        "callsign": "AEA61KF",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 929.64,
+        "velocity": 91.34
+    },
+    {
+        "bit_address": "3474da",
+        "callsign": "IBS16DR",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 246.42
+    },
+    {
+        "bit_address": "4076b0",
+        "callsign": "TUI6G",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10683.24,
+        "velocity": 204.44
+    },
+    {
+        "bit_address": "010298",
+        "callsign": "MSR768",
+        "origin_country": "Egypt",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "407739",
+        "callsign": "TOM15N",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 8458.2,
+        "velocity": 207.42
+    },
+    {
+        "bit_address": "4d2509",
+        "callsign": "EWG95X",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 5341.62,
+        "velocity": 197.01
+    },
+    {
+        "bit_address": "34860c",
+        "callsign": "AEA1509",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2689.86,
+        "velocity": 142.35
+    },
+    {
+        "bit_address": "3484d1",
+        "callsign": "ECOOZ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 647.7,
+        "velocity": 44.88
+    },
+    {
+        "bit_address": "4cadbf",
+        "callsign": "RYR242G",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11506.2,
+        "velocity": 264.93
+    },
+    {
+        "bit_address": "407569",
+        "callsign": "EZY27YK",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11544.3,
+        "velocity": 259.64
+    },
+    {
+        "bit_address": "4cae8f",
+        "callsign": "RYR2VV",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11521.44,
+        "velocity": 268.04
+    },
+    {
+        "bit_address": "348387",
+        "callsign": "EAX2US",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 906.78,
+        "velocity": 44.8
+    },
+    {
+        "bit_address": "4070ec",
+        "callsign": "EXS9YD",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11300.46,
+        "velocity": 195.15
+    },
+    {
+        "bit_address": "3986a1",
+        "callsign": "FHBVB",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 960.12,
+        "velocity": 53.7
+    },
+    {
+        "bit_address": "4d2239",
+        "callsign": "RYR5ZD",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10652.76,
+        "velocity": 274.37
+    },
+    {
+        "bit_address": "3c55c3",
+        "callsign": "EWG39C",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11353.8,
+        "velocity": 232.72
+    },
+    {
+        "bit_address": "4d2186",
+        "callsign": "WMT6257",
+        "origin_country": "Malta",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "71002c",
+        "callsign": "SVA379",
+        "origin_country": "Saudi Arabia",
+        "on_ground": false,
+        "geo_altitude": 11696.7,
+        "velocity": 223.97
+    },
+    {
+        "bit_address": "4d2085",
+        "callsign": "",
+        "origin_country": "Malta",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.9
+    },
+    {
+        "bit_address": "348213",
+        "callsign": "IBB78XJ",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 10774.68,
+        "velocity": 216.77
+    },
+    {
+        "bit_address": "348208",
+        "callsign": "VLG9ER",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 5692.14,
+        "velocity": 217.28
+    },
+    {
+        "bit_address": "3c66b4",
+        "callsign": "OCN3EL",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 5059.68,
+        "velocity": 198.03
+    },
+    {
+        "bit_address": "4d2021",
+        "callsign": "WMT6768",
+        "origin_country": "Malta",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "4082cb",
+        "callsign": "TOM4KC",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 11910.06,
+        "velocity": 192.3
+    },
+    {
+        "bit_address": "39de4a",
+        "callsign": "TVF8602",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 11849.1,
+        "velocity": 245.02
+    },
+    {
+        "bit_address": "344217",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 9.26
+    },
+    {
+        "bit_address": "89618e",
+        "callsign": "UAE186",
+        "origin_country": "United Arab Emirates",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 3.09
+    },
+    {
+        "bit_address": "3451cf",
+        "callsign": "AEA199",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.29
+    },
+    {
+        "bit_address": "345359",
+        "callsign": "VLG7KA",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9997.44,
+        "velocity": 260.98
+    },
+    {
+        "bit_address": "34548f",
+        "callsign": "MAB6",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 12.35
+    },
+    {
+        "bit_address": "34650f",
+        "callsign": "WFA1SM",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 967.74,
+        "velocity": 46.07
+    },
+    {
+        "bit_address": "4ca56b",
+        "callsign": "",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 144.78,
+        "velocity": 79.75
+    },
+    {
+        "bit_address": "4ca251",
+        "callsign": "RYR13PN",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 1089.66,
+        "velocity": 108.18
+    },
+    {
+        "bit_address": "4405ea",
+        "callsign": "",
+        "origin_country": "Austria",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "343386",
+        "callsign": "VLG7XU",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 2011.68,
+        "velocity": 147.04
+    },
+    {
+        "bit_address": "06a13b",
+        "callsign": "QTR60F",
+        "origin_country": "Qatar",
+        "on_ground": false,
+        "geo_altitude": 2019.3,
+        "velocity": 123.32
+    },
+    {
+        "bit_address": "495302",
+        "callsign": "",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 13.38
+    },
+    {
+        "bit_address": "39d312",
+        "callsign": "TVF53JT",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.72
+    },
+    {
+        "bit_address": "495298",
+        "callsign": "TAP1105",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.77
+    },
+    {
+        "bit_address": "49521a",
+        "callsign": "TAP472C",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.03
+    },
+    {
+        "bit_address": "400778",
+        "callsign": "",
+        "origin_country": "United Kingdom",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 5.92
+    },
+    {
+        "bit_address": "45d065",
+        "callsign": "VKG579",
+        "origin_country": "Denmark",
+        "on_ground": false,
+        "geo_altitude": 7406.64,
+        "velocity": 206.73
+    },
+    {
+        "bit_address": "341682",
+        "callsign": "IBS15WF",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 8900.16,
+        "velocity": 220.32
+    },
+    {
+        "bit_address": "34750f",
+        "callsign": "AEA5039",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1402.08,
+        "velocity": 93.53
+    },
+    {
+        "bit_address": "4cae67",
+        "callsign": "RYR5NW",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 11452.86,
+        "velocity": 279.02
+    },
+    {
+        "bit_address": "4cae4a",
+        "callsign": "RYR455F",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 2415.54,
+        "velocity": 112.96
+    },
+    {
+        "bit_address": "4d22bd",
+        "callsign": "RYR4HX",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10492.74,
+        "velocity": 233.29
+    },
+    {
+        "bit_address": "348386",
+        "callsign": "EAX2WS",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 944.88,
+        "velocity": 55.08
+    },
+    {
+        "bit_address": "3ceee1",
+        "callsign": "VJH313",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 11231.88,
+        "velocity": 202.72
+    },
+    {
+        "bit_address": "4d222a",
+        "callsign": "RYR28WH",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10706.1,
+        "velocity": 291.4
+    },
+    {
+        "bit_address": "4d2256",
+        "callsign": "RYR35TA",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10713.72,
+        "velocity": 286.32
+    },
+    {
+        "bit_address": "7114d6",
+        "callsign": "KNE661",
+        "origin_country": "Saudi Arabia",
+        "on_ground": false,
+        "geo_altitude": 7056.12,
+        "velocity": 192
+    },
+    {
+        "bit_address": "3443d5",
+        "callsign": "VLG24ET",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0
+    },
+    {
+        "bit_address": "34454a",
+        "callsign": "VLG28LN",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 9395.46,
+        "velocity": 193.32
+    },
+    {
+        "bit_address": "484fdf",
+        "callsign": "KLM91A",
+        "origin_country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "geo_altitude": 6446.52,
+        "velocity": 224.02
+    },
+    {
+        "bit_address": "020140",
+        "callsign": "MAC471",
+        "origin_country": "Morocco",
+        "on_ground": false,
+        "geo_altitude": 10203.18,
+        "velocity": 210.07
+    },
+    {
+        "bit_address": "3475d5",
+        "callsign": "",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 7.72
+    },
+    {
+        "bit_address": "346445",
+        "callsign": "EAX3H",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 411.48,
+        "velocity": 27.28
+    },
+    {
+        "bit_address": "4076e3",
+        "callsign": "BAW46BL",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 10850.88,
+        "velocity": 272.91
+    },
+    {
+        "bit_address": "345251",
+        "callsign": "AEA193",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.06
+    },
+    {
+        "bit_address": "395d6d",
+        "callsign": "BGA151N",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 2506.98,
+        "velocity": 134.79
+    },
+    {
+        "bit_address": "394a0f",
+        "callsign": "AFR898",
+        "origin_country": "France",
+        "on_ground": false,
+        "geo_altitude": 10370.82,
+        "velocity": 253.2
+    },
+    {
+        "bit_address": "4408c9",
+        "callsign": "EJU98TB",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11186.16,
+        "velocity": 225.89
+    },
+    {
+        "bit_address": "3424d2",
+        "callsign": "VLG5GM",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.29
+    },
+    {
+        "bit_address": "48c1a4",
+        "callsign": "RYR843M",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 11201.4,
+        "velocity": 241.48
+    },
+    {
+        "bit_address": "48c227",
+        "callsign": "RYR5LY",
+        "origin_country": "Poland",
+        "on_ground": false,
+        "geo_altitude": 708.66,
+        "velocity": 98.46
+    },
+    {
+        "bit_address": "06a0ad",
+        "callsign": "QTR99L",
+        "origin_country": "Qatar",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.51
+    },
+    {
+        "bit_address": "4952a8",
+        "callsign": "TAP093",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.77
+    },
+    {
+        "bit_address": "716ffd",
+        "callsign": "SVA228",
+        "origin_country": "Saudi Arabia",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 1.03
+    },
+    {
+        "bit_address": "495304",
+        "callsign": "TAP669",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 11498.58,
+        "velocity": 267.97
+    },
+    {
+        "bit_address": "408210",
+        "callsign": "EXS6KY",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 5516.88,
+        "velocity": 179.45
+    },
+    {
+        "bit_address": "0a0074",
+        "callsign": "DAH2007",
+        "origin_country": "Algeria",
+        "on_ground": false,
+        "geo_altitude": 3078.48,
+        "velocity": 123.37
+    },
+    {
+        "bit_address": "494113",
+        "callsign": "NJE612A",
+        "origin_country": "Portugal",
+        "on_ground": false,
+        "geo_altitude": 9852.66,
+        "velocity": 161.98
+    },
+    {
+        "bit_address": "3c6482",
+        "callsign": "DLH22F",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10241.28,
+        "velocity": 235.22
+    },
+    {
+        "bit_address": "3c6429",
+        "callsign": "CFG7AM",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10873.74,
+        "velocity": 235.73
+    },
+    {
+        "bit_address": "3c0cb2",
+        "callsign": "TUI82M",
+        "origin_country": "Germany",
+        "on_ground": false,
+        "geo_altitude": 10713.72,
+        "velocity": 291.46
+    },
+    {
+        "bit_address": "440d10",
+        "callsign": "EJU35LT",
+        "origin_country": "Austria",
+        "on_ground": false,
+        "geo_altitude": 11041.38,
+        "velocity": 226.78
+    },
+    {
+        "bit_address": "495212",
+        "callsign": "",
+        "origin_country": "Portugal",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 3.6
+    },
+    {
+        "bit_address": "4ca700",
+        "callsign": "RYR262Y",
+        "origin_country": "Ireland",
+        "on_ground": false,
+        "geo_altitude": 10721.34,
+        "velocity": 288.82
+    },
+    {
+        "bit_address": "34745a",
+        "callsign": "AEA1083",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 3550.92,
+        "velocity": 142.68
+    },
+    {
+        "bit_address": "399a71",
+        "callsign": "",
+        "origin_country": "France",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 0.0
+    },
+    {
+        "bit_address": "347651",
+        "callsign": "WFA1JR",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 868.68,
+        "velocity": 35.87
+    },
+    {
+        "bit_address": "40773b",
+        "callsign": "TOM28J",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 9730.74,
+        "velocity": 215.72
+    },
+    {
+        "bit_address": "4d24b3",
+        "callsign": "WZZ17JS",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 11041.38,
+        "velocity": 229.03
+    },
+    {
+        "bit_address": "4d2529",
+        "callsign": "WZZ283",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10698.48,
+        "velocity": 273.1
+    },
+    {
+        "bit_address": "4d2500",
+        "callsign": "RYR71DW",
+        "origin_country": "Malta",
+        "on_ground": false,
+        "geo_altitude": 10721.34,
+        "velocity": 288.36
+    },
+    {
+        "bit_address": "3004c2",
+        "callsign": "NOS4164",
+        "origin_country": "Italy",
+        "on_ground": false,
+        "geo_altitude": 10843.26,
+        "velocity": 233.06
+    },
+    {
+        "bit_address": "406250",
+        "callsign": "BAW515",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 3093.72,
+        "velocity": 174.87
+    },
+    {
+        "bit_address": "348382",
+        "callsign": "FBY88D",
+        "origin_country": "Spain",
+        "on_ground": false,
+        "geo_altitude": 1257.3,
+        "velocity": 47.21
+    },
+    {
+        "bit_address": "348441",
+        "callsign": "AEA49JA",
+        "origin_country": "Spain",
+        "on_ground": true,
+        "geo_altitude": 0.0,
+        "velocity": 12.86
+    },
+    {
+        "bit_address": "40837b",
+        "callsign": "EXS71LR",
+        "origin_country": "United Kingdom",
+        "on_ground": false,
+        "geo_altitude": 9738.36,
+        "velocity": 214.21
+    }
+]

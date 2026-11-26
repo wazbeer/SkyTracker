@@ -3,12 +3,12 @@ from aeroplanes import Aeroplane
 
 def filter_aeroplanes(aeroplanes: list[Aeroplane], countries: list[str]) -> list[Aeroplane]:
     filtered_aeroplanes = []
-    normalized_countries = [c.lower for c in countries]
+    normalized_countries = [c.lower() for c in countries]
     if not countries:
         return aeroplanes
     else:
         for aeroplane in aeroplanes:
-            if aeroplane.origin_country in normalized_countries:
+            if aeroplane.origin_country.lower() in normalized_countries:
                 filtered_aeroplanes.append(aeroplane)
         return filtered_aeroplanes
 
@@ -22,7 +22,7 @@ def get_aeroplanes_by_altitude(aeroplanes: list[Aeroplane], altitude_range: str)
             if min_altitude <= aeroplane.geo_altitude <= max_altitude:
                 filtered_aeroplanes.append(aeroplane)
         return filtered_aeroplanes
-    except ValueError:
+    except (ValueError, IndexError):
         return aeroplanes
 
 def sort_aeroplanes(aeroplanes: list[Aeroplane]) -> list[Aeroplane]:
