@@ -2,10 +2,7 @@ import json
 from abc import ABC, abstractmethod
 import os
 
-
-
 from aeroplanes import Aeroplane
-
 
 class BaseStorage(ABC):
 
@@ -21,7 +18,7 @@ class BaseStorage(ABC):
     def delete_aeroplane(self, aeroplane:Aeroplane)->None:
         pass
 
-class JsonSaver(BaseStorage):
+class JSONSaver(BaseStorage):
     def __init__(self, file_path: str = "data/aeroplanes.json") -> None:
         self.file_path = file_path
         dirname = os.path.dirname(self.file_path)
