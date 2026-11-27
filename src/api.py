@@ -1,23 +1,27 @@
-from abc import abstractmethod, ABC
+from abc import ABC, abstractmethod
+
 import requests
 
 
 class BaseAPI(ABC):
     @abstractmethod
-    def get_country_coordinates(self, country: str) -> tuple[float, float, float, float]:
+    def get_country_coordinates(
+        self, country: str
+    ) -> tuple[float, float, float, float]:
         pass
 
+
 class AeroplanesAPI(BaseAPI):
-    def get_country_coordinates(self, country: str) -> tuple[float, float, float, float]:
+    def get_country_coordinates(
+        self, country: str
+    ) -> tuple[float, float, float, float]:
         url = "https://nominatim.openstreetmap.org/search"
-        params = {
+        params: dict[str, str | int] = {
             "country": country,
             "format": "jsonv2",
-            "limit": 1
+            "limit": 1,
         }
-        headers = {
-            "User-Agent": "CourseWorkSingularity"
-        }
+        headers = {"User-Agent": "CourseWorkSingularity"}
 
         response = requests.get(url, params=params, headers=headers, timeout=10)
 
@@ -39,7 +43,7 @@ class AeroplanesAPI(BaseAPI):
             "lamin": bbox[0],
             "lamax": bbox[1],
             "lomin": bbox[2],
-            "lomax": bbox[3]
+            "lomax": bbox[3],
         }
 
         response = requests.get(url, params=params, timeout=15)
