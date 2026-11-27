@@ -1,12 +1,8 @@
 from src.aeroplanes import Aeroplane
 from src.api import AeroplanesAPI
-from src.services import (
-    filter_aeroplanes,
-    get_aeroplanes_by_altitude,
-    get_top_aeroplanes,
-    print_aeroplanes,
-    sort_aeroplanes,
-)
+from src.services import (filter_aeroplanes, get_aeroplanes_by_altitude,
+                          get_top_aeroplanes, print_aeroplanes,
+                          sort_aeroplanes)
 from src.storage import JSONSaver
 
 
